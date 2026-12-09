@@ -1,7 +1,359 @@
 {
-  "updateTime": "2026-12-08T20:11:03.467Z",
+  "updateTime": "2026-12-09T05:25:42.253Z",
   "total": 100,
   "news": [
+    {
+      "title": "消息称理想考虑拆分 AI 眼镜业务，明年初启动独立融资",
+      "link": "https://www.ithome.com/1/039/077.htm",
+      "summary": "IT之家 12 月 9 日消息，今天（9 日）上午，雷峰网爆料称，理想汽车正考虑独立拆分 AI 眼镜业务，或将于 2027 年初启动融资，范皓宇担任负责人。这一调整的基础，是第一代 Livis 已经取得的市场进展。目前，理想第一代 AI 眼镜 Livis 累计出货量超过 10 万套，已完成产品从 0 到 1 的验证。接下来，该业务将面向理想车主之外更广泛的用户群体，提供产品和服务。消息称理想第二代...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-09 03:25:21",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "消息称余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室",
+      "link": "https://www.ithome.com/1/039/076.htm",
+      "summary": "IT之家 12 月 9 日消息，据“创智记”公众号消息，从多位内部人士处了解，今年 10 月左右，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室。据IT之家此前报道，6 月 12 日，在华为开发者大会 HDC 2026 主题演讲中，余承东正式发布开源盘古 openPangu 2.0。11 月 15 日，华为云宣布...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-09 03:19:53",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "一句话生成电影声景，昆仑万维发布全球首个全音频一体化模型 SkyAudio",
+      "link": "https://www.ithome.com/1/039/075.htm",
+      "summary": "IT之家 12 月 9 日消息，昆仑万维今日宣布，正式发布全球首个全音频场景理解、生成、编辑一体化模型 SkyAudio。据介绍，SkyAudio 把语音、音乐、音效与环境声放进同一个模型：既可以从文字生成完整声景，也能按指令修改已有音频，覆盖 74 种音频编辑功能、支持 400 多种语言和 26 种中文方言。IT之家附官方详细介绍如下：过去做一段声音，要在配音、音效、配乐几个工具之间来回切换，改...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-09 03:18:23",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "开源项目解锁新玩法：让 Win11 电脑模拟 iPhone Duo 运行苹果 iOS 27",
+      "link": "https://www.ithome.com/1/039/073.htm",
+      "summary": "IT之家 12 月 9 日消息，科技媒体 TechRadar 今天（12 月 9 日）发布博文，介绍名为 vphone-windows 的开源项目，用户无需任何苹果硬件，即可在 Windows 10、Windows 11 电脑上运行苹果完整版 iOS 27。该项目基于已有的 vphone-linux 成果开发，通过在英特尔和 AMD 的主流 64 位处理器上模拟 iPhone，运行苹果官方的正版系...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-09 03:17:42",
+      "category": "chip",
+      "thumbnail": ""
+    },
+    {
+      "title": "一加 Turbo 7 Pro 确认有“终极大招”，李杰放话超越同档所有 Turbo 机型",
+      "link": "https://www.ithome.com/1/039/072.htm",
+      "summary": "IT之家 12 月 9 日消息，今天（9 日）上午，一加中国区总裁 @李杰Louis 在微博发文预热一加 Turbo 7 Pro 手机：此次不只是屏幕、影像全面升档，性能还有个「终极大招」—— 直接超越同档所有 Turbo 机型，游戏体验也能比肩当代电竞旗舰。“放眼整个 Turbo 档历史，这都是头一次。”李杰此前已确认新机支持全局 165Hz 超高刷，并称其“不仅会是 Turbo 档首个，而且还...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-09 03:13:00",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "查看量破 820 万：专家官宣靠 Claude AI 连续攻克 ABC 猜想等重磅数学难题",
+      "link": "https://www.ithome.com/1/039/071.htm",
+      "summary": "IT之家 12 月 9 日消息，Anthropic 员工莱文特 · 阿尔珀厄（Levent Alpöge）昨日（12 月 8 日）在 X 平台发布推文，在宣布广义黎曼猜想（GRH）取得进展后的几天，称与一位暂未公开姓名的同事重度调用 Claude，在数论领域取得 8 项新成果。IT之家发稿前，该帖子查看量超过 821.3 万次，引发网友热议。IT之家援引推文内容，简要介绍相关成果如下，帖子表示以下...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-09 03:12:15",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "奥迪 E7X 获 AUDI OS 2.2.1 升级，Momenta R7 世界模型上车",
+      "link": "https://www.ithome.com/1/039/070.htm",
+      "summary": "IT之家 12 月 9 日消息，上汽奥迪今日宣布，AUDI OS 2.2.1 陆续推送，Momenta R7 世界模型来袭。车位到车位导航辅助驾驶记忆泊车 2.0自适应巡航辅助增强行泊辅助升级主动安全升级显示与交互升级智慧座舱升级IT之家附完整更新内容如下：相关阅读：《奥迪 E7X 获批 L3 级路试牌照，Momenta L3 级自动驾驶能力全球首发》《上汽奥迪 E7X 将成奥迪全球首个 L3 车...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-09 03:11:45",
+      "category": "auto",
+      "thumbnail": ""
+    },
+    {
+      "title": "最快 36 秒充满，亿纬锂能详解 100C 超高倍率赛车电芯",
+      "link": "https://www.ithome.com/1/039/068.htm",
+      "summary": "IT之家 12 月 9 日消息，亿纬锂能通过公众号发文介绍了自家的“赛车电池”，号称是一款不可能存在的电池。该电池配备的赛车电芯具备 100C+ 超高倍率充放电、超高温零漏液的特性，采用超薄电极制备工艺，电极厚度较行业主流功率型电池减薄 60%。其放电速度约为普通电动汽车全力加速时的 30 倍，能够支撑赛车在直道超车、出弯抢位等关键阶段持续、稳定地释放动力。根据介绍，亿纬锂能赛车电芯具备 100C...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-09 03:03:36",
+      "category": "energy",
+      "thumbnail": ""
+    },
+    {
+      "title": "柯达重返缩微胶片制造，新品保存时间长达 500 年",
+      "link": "https://www.ithome.com/1/039/065.htm",
+      "summary": "IT之家 12 月 9 日消息，Eastman Kodak（伊士曼柯达）当地时间 8 日宣布重返缩微胶片制造领域。该领域此前的最后一家主要供应商已于 2025 年退出市场。柯达将新款缩微胶片定位为补充数字档案的归档模拟存储介质，瞄准政府机构、大学、图书馆等组织的关键记录保存需求。其新款缩微胶片采用明胶银乳剂和耐用的 ESTAR 聚酯基材，经冲洗和按照档案保存标准储存后，可保存长达 500 年。柯达...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-09 03:01:03",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "特斯拉 2026 假日更新海外即将推送：FSD V15 扩大覆盖，Grok 登陆英特尔车型",
+      "link": "https://www.ithome.com/1/039/058.htm",
+      "summary": "IT之家 12 月 9 日消息，特斯拉的 2026 假日更新即将推出。特斯拉当地时间 12 月 8 日在社交平台 X 上公布了完整的功能清单，并表示该版本即将开始推送。今年的更新将 FSD V15 带给更多车主，把 Grok 带到基于英特尔芯片的车辆上，并新增了贴花编辑器、重新打造的圣诞老人模式，以及特斯拉游戏厅（Tesla Arcade）中的一款全新 Roadster 游戏。IT之家附本次更新的...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-09 02:58:14",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "美光看起来“诡异般地”像启动股票回购之前的苹果",
+      "link": "https://www.tmtpost.com/8233818.html",
+      "summary": "在这家存储芯片制造商本周晚些时候可以重新启动股票回购之前，Micron 的股价已开始上涨。...",
+      "source": "钛媒体",
+      "sourceKey": "tmt",
+      "region": "cn",
+      "pubDate": "2026-12-09 02:30:24",
+      "category": "chip",
+      "thumbnail": ""
+    },
+    {
+      "title": "MiniMax，疯狂补课",
+      "link": "https://www.tmtpost.com/8233734.html",
+      "summary": "市值回升，需要新故事...",
+      "source": "钛媒体",
+      "sourceKey": "tmt",
+      "region": "cn",
+      "pubDate": "2026-12-09 02:27:52",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "字节大重构 大厂等不起了",
+      "link": "https://www.tmtpost.com/8233577.html",
+      "summary": "张一鸣：字节有能力与OpenAI、Anthropic 展开竞争。...",
+      "source": "钛媒体",
+      "sourceKey": "tmt",
+      "region": "cn",
+      "pubDate": "2026-12-09 02:27:50",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "台积电、英特尔、长电，齐赌四大封装路线",
+      "link": "https://www.tmtpost.com/8233341.html",
+      "summary": "台积电、英特尔和长电科技，同步发力先进封装。...",
+      "source": "钛媒体",
+      "sourceKey": "tmt",
+      "region": "cn",
+      "pubDate": "2026-12-09 02:27:49",
+      "category": "chip",
+      "thumbnail": ""
+    },
+    {
+      "title": "梁汝波亲自直管大模型，字节跳动为何大改组织架构",
+      "link": "https://www.tmtpost.com/8233786.html",
+      "summary": "从这封全员信来看，职能化是手段，提升“计算换智能”的效率是目的，“勇攀高峰”是目标。...",
+      "source": "钛媒体",
+      "sourceKey": "tmt",
+      "region": "cn",
+      "pubDate": "2026-12-09 02:24:09",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "苹果想让别家Agent给Siri当“小弟”",
+      "link": "https://www.tmtpost.com/8233348.html",
+      "summary": "如何优雅地自己革自己的命？...",
+      "source": "钛媒体",
+      "sourceKey": "tmt",
+      "region": "cn",
+      "pubDate": "2026-12-09 01:56:54",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "平头哥前世今生",
+      "link": "https://www.tmtpost.com/8233661.html",
+      "summary": "马云重返平头哥，彰显阿里芯片战略重要性，平头哥布局国产GPU，与英伟达竞争加剧，推动AI全栈发展。...",
+      "source": "钛媒体",
+      "sourceKey": "tmt",
+      "region": "cn",
+      "pubDate": "2026-12-09 01:56:51",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer....",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "region": "us",
+      "pubDate": "2026-12-08 23:54:44",
+      "category": "space",
+      "thumbnail": ""
+    },
+    {
+      "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+      "link": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
+      "summary": "In a bear vs. human vs. worms matchup, the worms have a sinister edge....",
+      "source": "Ars Technica",
+      "sourceKey": "arstechnica",
+      "region": "us",
+      "pubDate": "2026-12-08 23:27:28",
+      "category": "other",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-601067166-500x500.jpg"
+    },
+    {
+      "title": "【钛晨报】16部门印发通知，部署开展服务业发展促就业行动；马斯克：SpaceX有望在2028年载人登月，未来五至六年内星舰将登陆火星；东山精密：拟51亿元投建总部及光电集群项目",
+      "link": "https://www.tmtpost.com/8233510.html",
+      "summary": "字节跳动组织调整，打造以产品技术驱动的职能型组织；阿里发布新一代视频大模型HappyWan；蚂蚁整合灵光阿宝，加码个人智能体；Anthropic和OpenAI被曝发现椭圆曲线密码学漏洞；雀巢公司疑似遭网络攻击和勒索；英伟达股东就黄仁勋复职起诉董事会；工信部：要加快建设全球领先的信息基础设施体系，推进卫星互联网与地面网络等深度融合；消费品国家标准升级方案发布，以标准提振消费；五部门：科学布局加工产能...",
+      "source": "钛媒体",
+      "sourceKey": "tmt",
+      "region": "cn",
+      "pubDate": "2026-12-08 23:20:00",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+      "link": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+      "summary": "Microsoft hands migration control to IT administrators....",
+      "source": "Ars Technica",
+      "sourceKey": "arstechnica",
+      "region": "us",
+      "pubDate": "2026-12-08 23:09:00",
+      "category": "other",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/new_MS_Outlook-500x500.png"
+    },
+    {
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation ...",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "region": "us",
+      "pubDate": "2026-12-08 23:06:51",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "link": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear....",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "region": "us",
+      "pubDate": "2026-12-08 22:54:27",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "Skydance’s co-CEO thinks it could be as big as YouTube",
+      "link": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+      "summary": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said...",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "region": "us",
+      "pubDate": "2026-12-08 22:37:20",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in ...",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "region": "us",
+      "pubDate": "2026-12-08 21:31:00",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "Vevo is shutting down in 2027",
+      "link": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+      "summary": "Artists’ music videos will continue to be accessible through their official YouTube channels....",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "region": "us",
+      "pubDate": "2026-12-08 21:26:35",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "Apple’s robot HomeView may launch next year",
+      "link": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+      "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the c...",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "region": "us",
+      "pubDate": "2026-12-08 21:25:51",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+      "link": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+      "summary": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away....",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "region": "us",
+      "pubDate": "2026-12-08 21:20:00",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "Brand-new PS5 games can ship on disc in 2028",
+      "link": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+      "summary": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by ...",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "region": "us",
+      "pubDate": "2026-12-08 20:34:50",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think th...",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "region": "us",
+      "pubDate": "2026-12-08 20:32:13",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+      "link": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+      "summary": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice...",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "region": "us",
+      "pubDate": "2026-12-08 20:31:25",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "US government loosens block on wind power approvals",
+      "link": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+      "summary": "The recent infrastructure law may be driving the approvals....",
+      "source": "Ars Technica",
+      "sourceKey": "arstechnica",
+      "region": "us",
+      "pubDate": "2026-12-08 20:14:43",
+      "category": "other",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2204378076-500x500.jpg"
+    },
     {
       "title": "Interesting fact: Nvidia took Enron’s place on the S&amp;P 500",
       "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
@@ -60,7 +412,7 @@
     {
       "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
       "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by the Associated Press and The New York T...",
+      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York T...",
       "source": "The Verge",
       "sourceKey": "theverge",
       "region": "us",
@@ -146,28 +498,6 @@
       "thumbnail": ""
     },
     {
-      "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
-      "link": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
-      "summary": "The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion....",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "region": "us",
-      "pubDate": "2026-12-08 18:00:00",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "Canva’s new AI agent can design across its entire platform",
-      "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, ...",
-      "source": "The Verge",
-      "sourceKey": "theverge",
-      "region": "us",
-      "pubDate": "2026-12-08 18:00:00",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
       "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
       "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
       "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers....",
@@ -190,17 +520,6 @@
       "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/designTOP-ALT-500x500.jpg"
     },
     {
-      "title": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
-      "link": "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal",
-      "summary": "Top streamer Kai Cenat has struck a multi-year agreement with Amazon, spanning Twitch, Prime Video, Amazon MGM Studios, and the company's podcasting platform, Wondery. The deal is worth up to $125 mil...",
-      "source": "The Verge",
-      "sourceKey": "theverge",
-      "region": "us",
-      "pubDate": "2026-12-08 17:36:25",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
       "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
       "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/",
       "summary": "Help raise a charity haul that's already near $9,000 in just a few days....",
@@ -210,50 +529,6 @@
       "pubDate": "2026-12-08 17:23:27",
       "category": "ai",
       "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity-500x330.jpg"
-    },
-    {
-      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-      "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-      "summary": "The new model rolls out across Google's Gemini ecosystem today....",
-      "source": "Ars Technica",
-      "sourceKey": "arstechnica",
-      "region": "us",
-      "pubDate": "2026-12-08 17:14:00",
-      "category": "ai",
-      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-500x500-1796747844.png"
-    },
-    {
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-      "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States....",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "region": "us",
-      "pubDate": "2026-12-08 17:00:38",
-      "category": "chip",
-      "thumbnail": ""
-    },
-    {
-      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-      "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-      "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns....",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "region": "us",
-      "pubDate": "2026-12-08 17:00:00",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-      "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-      "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with ...",
-      "source": "The Verge",
-      "sourceKey": "theverge",
-      "region": "us",
-      "pubDate": "2026-12-08 17:00:00",
-      "category": "ai",
-      "thumbnail": ""
     },
     {
       "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
@@ -274,72 +549,6 @@
       "sourceKey": "mit-tech",
       "region": "us",
       "pubDate": "2026-12-08 17:00:00",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "Toba supervolcano has fuel for eruptions, but not as big as its past ones",
-      "link": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
-      "summary": "Map of a supervolcano's plumbing spots fresh magma remains of past eruptions....",
-      "source": "Ars Technica",
-      "sourceKey": "arstechnica",
-      "region": "us",
-      "pubDate": "2026-12-08 16:52:35",
-      "category": "ai",
-      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1149741066-500x500.jpg"
-    },
-    {
-      "title": "The Apple Watch Series 12 has returned to its lowest price to date",
-      "link": "https://www.theverge.com/gadgets/1051670/apple-watch-series-12-magic-mouse-usb-c-deal-sale",
-      "summary": "From the latest AirPods Pro to the new Amazon Echo Time, many of our favorite Black Friday deals have returned just in time for the holidays. One of our favorites extends to the Apple Watch Series 12,...",
-      "source": "The Verge",
-      "sourceKey": "theverge",
-      "region": "us",
-      "pubDate": "2026-12-08 16:43:23",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
-      "link": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
-      "summary": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers....",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "region": "us",
-      "pubDate": "2026-12-08 16:41:00",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
-      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
-      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them...",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "region": "us",
-      "pubDate": "2026-12-08 16:00:00",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more....",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "region": "us",
-      "pubDate": "2026-12-08 16:00:00",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-      "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-      "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least you...",
-      "source": "The Verge",
-      "sourceKey": "theverge",
-      "region": "us",
-      "pubDate": "2026-12-08 16:00:00",
       "category": "ai",
       "thumbnail": ""
     },
@@ -377,124 +586,25 @@
       "thumbnail": ""
     },
     {
-      "title": "雷克沙 BLUE SE 存储卡发售：读速 100MB/s，32GB 售价 49 元",
-      "link": "https://www.ithome.com/1/038/943.htm",
-      "summary": "IT之家 12 月 8 日消息，雷克沙 BLUE SE 存储卡（MicroSD）现已在京东开售，提供多个版本可选：32GB：49 元，学生 47 元64GB：69 元，学生 66 元128GB：99 元，学生 96 元京东雷克沙（Lexar）32GB TF（MicroSD）存储卡 V10 A1 读 100MB/s 监控录像平板内存卡 录制高清视频 一卡多用 (蓝卡 SE)49 元直达链接该产品符合...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
+      "title": "AT&amp;T和T-Mobile正在花钱买增长，但投资者并不买账",
+      "link": "https://www.tmtpost.com/8233574.html",
+      "summary": "由于有关设备补贴增加、零售业务扩张成本上升以及光纤价格下降的警告，AT&amp;T和T-Mobile股价下跌。...",
+      "source": "钛媒体",
+      "sourceKey": "tmt",
       "region": "cn",
-      "pubDate": "2026-12-08 15:27:22",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "乘联分会数据披露：小米澎程 N90 汽车 11 月批发销量超两万辆",
-      "link": "https://www.ithome.com/1/038/942.htm",
-      "summary": "IT之家 12 月 8 日消息，乘联分会今日公布的 2026 年 11 月份全国乘用车市场分析报告显示，11 月乘用车批发销量超两万辆的车型有 28 个。其中新能源车型占绝对主力地位。IT之家注意到，小米澎程 N90 汽车的 11 月批发销量超两万辆，达 20,038 辆。据IT之家此前报道，小米汽车官方本月初宣布，2026 年 11 月，小米汽车交付量超过 50,000 台。今年 11 月底，在...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-08 15:25:48",
+      "pubDate": "2026-12-08 14:57:48",
       "category": "other",
       "thumbnail": ""
     },
     {
-      "title": "时隔近 6 年，魅族新机魅蓝 30 再次不附送充电器",
-      "link": "https://www.ithome.com/1/038/941.htm",
-      "summary": "IT之家 12 月 8 日消息，魅族科技今日宣布推出魅蓝 30 手机，搭载 Helio G99 处理器、配备 6.56 英寸高刷护眼屏，首发售价 899 元起。IT之家查询京东商品页面发现，魅蓝 30 的包装盒内提供清水壳、取卡针、数据线和说明书等配件，但没有附赠充电器。客户也表示，该机并没有附赠充电器。作为参考，魅族上一次在包装盒内取消附送充电器，还是 2021 年的魅族 18 系列。当时官方表...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
+      "title": "前次募投失约，股价腰斩缺口仍在，美迪凯再募7亿遭灵魂追问",
+      "link": "https://www.tmtpost.com/8233565.html",
+      "summary": "题材炒作退潮，再融资填平转型巨亏？...",
+      "source": "钛媒体",
+      "sourceKey": "tmt",
       "region": "cn",
-      "pubDate": "2026-12-08 15:23:36",
-      "category": "energy",
-      "thumbnail": ""
-    },
-    {
-      "title": "卡巴斯基：2026 年平均每天新发现 52.2 万个恶意文件，AI 仿冒攻击增长 3 倍",
-      "link": "https://www.ithome.com/1/038/940.htm",
-      "summary": "IT之家 12 月 8 日消息，卡巴斯基今日发布的《2026 年安全公告》显示，其安全解决方案在 2026 年平均每天发现 52.2 万个新恶意文件，较 2025 年同比增长 4.4%。与此同时，全球伪装成热门人工智能工具的恶意软件及潜在不受欢迎应用检测数量同比增长至原来的 3 倍。卡巴斯基指出，攻击者正利用热门 AI 产品的品牌影响力，将恶意软件伪装成合法应用，诱导用户下载和安装。被仿冒的产品包...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-08 15:22:40",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "OWC 推出 USB4 便携扩展坞，配备双 HDMI 2.1 接口",
-      "link": "https://www.ithome.com/1/038/939.htm",
-      "summary": "IT之家 12 月 8 日消息，OWC（Other World Computing）今日宣布推出 USB4 便携扩展坞，售价 109.99 美元（IT之家注：现汇率约合 734.7 元人民币）。新品专为创意工作者和专业人士设计，适配 Mac 和 iPad 等设备。据介绍，这款扩展坞配备 1 个 USB4 接口和 2 个独立的 HDMI 2.1 接口，可连接两台显示器，最高支持 4K 120Hz 输...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-08 15:06:49",
-      "category": "energy",
-      "thumbnail": ""
-    },
-    {
-      "title": "第 98 条蔚来加电风景线“G317 川藏北线”正式贯通：全长 2,422 公里，沿途布局 22 座充换电站",
-      "link": "https://www.ithome.com/1/038/938.htm",
-      "summary": "IT之家 12 月 8 日消息，蔚来官方今日宣布，第 98 条蔚来加电风景线 —— G317 川藏北线正式贯通。线路全长 2,422 公里，沿途布局 22 座充换电站，从成都出发，可沿 G317 川藏北线直达拉萨。IT之家附路线总览：成都 → 都江堰 → 汶川 → 理县 → 马尔康 → 炉霍 → 甘孜 → 德格 → 江达 → 昌都 → 丁青 → 巴青 → 那曲 → 拉萨全程天数：9 天 8 晚沿途...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-08 15:02:56",
-      "category": "energy",
-      "thumbnail": ""
-    },
-    {
-      "title": "The EV market isn't getting a fair shake in America",
-      "link": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/",
-      "summary": "Shifting policies and shrinking choices make it harder to measure Americans' EV demand....",
-      "source": "Ars Technica",
-      "sourceKey": "arstechnica",
-      "region": "us",
-      "pubDate": "2026-12-08 15:00:12",
-      "category": "ai",
-      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2021/02/2021-Ford-Mustang-Mach-E-5-500x500.jpg"
-    },
-    {
-      "title": "10:00 蹲点抢：淘宝至高 8888 元 12.12 红包首发， 200 淘金币人人有份",
-      "link": "https://www.ithome.com/1/038/937.htm",
-      "summary": "淘宝 12.12 无门槛红包至高 8888 元，12 月 9 日 10 点首发开抢，全天大加码：点此抽红包。本次红包面额至高 8888 元，随机掉落 1212/66/5 元大额红包。另外每人每天还可领 200 淘金币（相当于 2 元），当天 24 点前可用，中奖率 95% 起，至高 100000 金币。京东 12.12 月黑风高夜 20:00 都是好价：点此前往主会场。...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-08 14:54:48",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "日本目标到 2035 财年建成 20GW AI 数据中心，将积极确保电力供给",
-      "link": "https://www.ithome.com/1/038/936.htm",
-      "summary": "IT之家 12 月 8 日消息，日本内阁当地时间今日举行第 11 次日本成长战略会议。日本经济产业大臣赤泽亮正在会上表示，该国计划到 2031 财年建成 10GW 规模 AI 数据中心，并到 2035 财年翻倍规模。为达成这一目标，日本到 2031 财年、2035 财年需分别确保 15GW 和 30GW 的电力基础设施。日本政府计划支持发电站-数据中心一体化项目；充分利用现有电网潜力并加速新电网建...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-08 14:54:20",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "天翼电信终端公司联合优必选发布人形机器人营业员“小优”，计划向全国数万家电信营业厅拓展",
-      "link": "https://www.ithome.com/1/038/935.htm",
-      "summary": "IT之家 12 月 8 日消息，据优必选官方消息，天翼电信终端公司近日联合优必选，在 2026 数智科技生态大会发布超仿生人形机器人营业员“小优”，计划逐步向全国数万家电信营业厅网点拓展。IT之家了解到，“小优”基于优必选超仿生人形机器人 U1 Pro 打造，围绕电信营业厅迎宾引流、咨询分流、业务引导和品牌展示等需求，可在入口承担迎宾接待与智能导览，主动感知用户到访并引导分流；在业务区提供业务咨询...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-08 14:53:53",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "理想汽车：在 L2 阶段，不对高阶辅助驾驶软件额外收费",
-      "link": "https://www.ithome.com/1/038/934.htm",
-      "summary": "IT之家 12 月 8 日消息，据第一财经报道，今日，理想方面回应第一财经称，高阶辅助驾驶是智能汽车的重要组成部分，付费会导致消费者不能充分感受到智能化带来的用车便利，所以“在 L2 阶段，我们不对高阶辅助驾驶软件额外收费”。报道提到，多家车企对智驾收费产生分歧。受访专家认为，智能驾驶的收费与免费难以用简单的模式优劣之争来进行判断，这是发展到当下阶段，企业基于规模、研发能力与用户定位作出的战略选择...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-08 14:50:20",
-      "category": "auto",
+      "pubDate": "2026-12-08 14:56:24",
+      "category": "other",
       "thumbnail": ""
     },
     {
@@ -641,28 +751,6 @@
       "thumbnail": ""
     },
     {
-      "title": "大模型2026，谁在领跑谁在陪跑",
-      "link": "https://www.tmtpost.com/8233037.html",
-      "summary": "轮番领先成常态。...",
-      "source": "钛媒体",
-      "sourceKey": "tmt",
-      "region": "cn",
-      "pubDate": "2026-12-08 09:51:58",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "阿里HappyWan45秒的胜利，和视频模型算不过来的账",
-      "link": "https://www.tmtpost.com/8232971.html",
-      "summary": "Sora没能跨过的那道坎还在。...",
-      "source": "钛媒体",
-      "sourceKey": "tmt",
-      "region": "cn",
-      "pubDate": "2026-12-08 09:51:55",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
       "title": "活动预告 | 灵玑 OS 开源开发者线下沙龙将于 12 月 11 日举行",
       "link": "https://my.oschina.net/u/4806939/blog/19828603",
       "summary": "12 月 11 日，2026 灵玑 OS 开源开发者线下沙龙将在京举行。现场将带来跨端记忆引擎、开源智能体基础框架两项技术分享，以及多 Agent 协同生态产业圆桌，集中呈现灵玑 OS 在智能体基础设施方面的技术探索。...",
@@ -670,61 +758,6 @@
       "sourceKey": "oschina",
       "region": "cn",
       "pubDate": "2026-12-08 09:46:37",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "如何面试成为大厂的公关总监",
-      "link": "https://www.tmtpost.com/8232387.html",
-      "summary": "经济萧条，大厂招的不是公关总监，是一根保险丝。...",
-      "source": "钛媒体",
-      "sourceKey": "tmt",
-      "region": "cn",
-      "pubDate": "2026-12-08 09:45:45",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "即时零售和社区团购，开始互相「抄作业」",
-      "link": "https://www.tmtpost.com/8232810.html",
-      "summary": "分工&gt;替代。...",
-      "source": "钛媒体",
-      "sourceKey": "tmt",
-      "region": "cn",
-      "pubDate": "2026-12-08 09:45:37",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "M4给MiniMax续命",
-      "link": "https://www.tmtpost.com/8232812.html",
-      "summary": "M4带回来的究竟是一次情绪修复，还是这家公司真正走出了困局？...",
-      "source": "钛媒体",
-      "sourceKey": "tmt",
-      "region": "cn",
-      "pubDate": "2026-12-08 09:45:32",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "Claude用户投奔谷歌，反重力再烂都挡不住",
-      "link": "https://www.tmtpost.com/8232826.html",
-      "summary": "模型好才是真的好。...",
-      "source": "钛媒体",
-      "sourceKey": "tmt",
-      "region": "cn",
-      "pubDate": "2026-12-08 09:45:26",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "中一签赚超18万，中际旭创背后公司上市，早期机构回报达70倍",
-      "link": "https://www.tmtpost.com/8232955.html",
-      "summary": "猎奇智能上市，首日大涨372.68%。...",
-      "source": "钛媒体",
-      "sourceKey": "tmt",
-      "region": "cn",
-      "pubDate": "2026-12-08 09:45:20",
       "category": "other",
       "thumbnail": ""
     },
@@ -740,28 +773,6 @@
       "thumbnail": ""
     },
     {
-      "title": "AI正在终结廉价消费电子时代",
-      "link": "https://www.tmtpost.com/8232963.html",
-      "summary": "AI数据中心需求推高存储芯片成本，低价手机、电脑及影像设备随之涨价，消费电子的规模采购优势减弱。入门设备变贵，可能抬高互联网与AI使用门槛；行业要重新寻找低成本生产、维修升级和二手流通的价值。...",
-      "source": "钛媒体",
-      "sourceKey": "tmt",
-      "region": "cn",
-      "pubDate": "2026-12-08 09:42:04",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "最先用上物理AI的，可能是蓝翔的挖掘机师傅",
-      "link": "https://www.tmtpost.com/8232845.html",
-      "summary": "徐工、三一、柳工杀入新赛道。...",
-      "source": "钛媒体",
-      "sourceKey": "tmt",
-      "region": "cn",
-      "pubDate": "2026-12-08 09:42:00",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
       "title": "Why nostalgia and retro tech went mainstream this year",
       "link": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
       "summary": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTu...",
@@ -770,17 +781,6 @@
       "region": "us",
       "pubDate": "2026-12-08 09:40:15",
       "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "本土酒店出海东南亚的蜜糖与砒霜，藏在这座老挝小城",
-      "link": "https://www.tmtpost.com/8232473.html",
-      "summary": "湄公河边，中国酒店出海的两张面孔。...",
-      "source": "钛媒体",
-      "sourceKey": "tmt",
-      "region": "cn",
-      "pubDate": "2026-12-08 09:37:28",
-      "category": "other",
       "thumbnail": ""
     },
     {
