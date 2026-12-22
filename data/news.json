@@ -1,17 +1,490 @@
 {
-  "updateTime": "2026-12-22T11:15:17.220Z",
+  "updateTime": "2026-12-22T19:02:04.420Z",
   "total": 110,
   "news": [
     {
-      "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
-      "link": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
-      "summary": "The far-right movement suffered serious blows in 2026. Rather than slink away, they’re resurrecting an old standby that inspired Trumpism in the first place....",
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws....",
       "source": "Wired",
       "sourceKey": "wired",
       "region": "us",
-      "pubDate": "2026-12-22 11:00:00",
+      "pubDate": "2026-12-22 18:00:43",
+      "category": "ai",
+      "thumbnail": "https://media.wired.com/photos/6b296a6cc60b182103d62d2b/master/pass/Security_Exclusive-Anthropic.gif"
+    },
+    {
+      "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+      "link": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+      "summary": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a ...",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "region": "us",
+      "pubDate": "2026-12-22 17:49:44",
       "category": "other",
-      "thumbnail": "https://media.wired.com/photos/6b1c8f1b2209bfc9366f5ba9/master/pass/politics_far_right_hard_year_2027.jpg"
+      "thumbnail": ""
+    },
+    {
+      "title": "Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire",
+      "link": "https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/",
+      "summary": "Intel’s top executive, Lip-Bu Tan, has started a new venture capital firm with his son. “It’s kind of my hobby,” Tan tells WIRED....",
+      "source": "Wired",
+      "sourceKey": "wired",
+      "region": "us",
+      "pubDate": "2026-12-22 17:27:10",
+      "category": "chip",
+      "thumbnail": "https://media.wired.com/photos/6b22cb72b053d8a02b29c76d/master/pass/Intel-CEO-New-Venture-Fund-Business-2303161917.jpg"
+    },
+    {
+      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+      "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+      "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks....",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "region": "us",
+      "pubDate": "2026-12-22 17:21:13",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"...",
+      "source": "Ars Technica",
+      "sourceKey": "arstechnica",
+      "region": "us",
+      "pubDate": "2026-12-22 17:20:26",
+      "category": "other",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-500x500.jpg"
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers....",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "region": "us",
+      "pubDate": "2026-12-22 16:41:50",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+      "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+      "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators....",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "region": "us",
+      "pubDate": "2026-12-22 16:36:21",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "Amazon is now knocking more than 80 percent off select streaming services",
+      "link": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+      "summary": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Ama...",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "region": "us",
+      "pubDate": "2026-12-22 16:00:00",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "谷歌集中清退部分 AI Pro 违规订阅用户，黑五 99 美元优惠购买后也遭退款",
+      "link": "https://www.ithome.com/1/045/997.htm",
+      "summary": "IT之家 12 月 22 日消息，今日有大量用户反馈称，谷歌开始集中取消部分用户的 Google AI Pro 订阅，并通过原支付渠道自动退款。有用户咨询客服后得到的解释是，如果账号实际使用地区与付款资料所在地区不一致即可能触发风控机制。据蓝点网及部分网友反馈，从 12 月 22 日起，部分此前通过黑五优惠开通 Google AI Pro 的用户陆续收到谷歌发送的自动退款邮件。邮件称，用户的 Go...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-22 15:57:13",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "消息称荣耀 2nm 骁龙旗舰芯阔折叠工程机电池 7K 开头：主打“超平整无感折痕”，春节后见",
+      "link": "https://www.ithome.com/1/045/996.htm",
+      "summary": "IT之家 12 月 22 日消息，博主 @数码闲聊站 今日发文透露，某厂搭载 2nm 骁龙处理器的阔折叠工程机的电池是 7K 开头，主打超平整无感折痕，春节后见。独家信息，2nm 骁龙阔折叠工程机的电池是 7K 开头，7.6 英寸阔屏的堆叠就这样了，听说这代铰链升级比较大，主打超平整无感折痕，2nm 性能 / 新硅电池 / 2 亿全焦段影像还是有亮点，春节后见。从博主的暗示表情及评论区讨论来看，此...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-22 15:54:36",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "无锡首个华为昇腾 950DT 算力集群上线，已完成 DeepSeek、Kimi 适配验证",
+      "link": "https://www.ithome.com/1/045/995.htm",
+      "summary": "IT之家 12 月 22 日消息，12 月 21 日，无锡梁溪科技城数智经济产业园内，搭载昇腾 950DT 芯片的智能算力集群正式上线。这是无锡首个搭载该芯片的智能算力集群，作为梁溪科技城公共算力服务平台的核心工程，面向人工智能产业提供国产高性能算力供给。该集群部署华为 Atlas 650E 算力服务器，单机搭载 8 颗昇腾 950DT 芯片。昇腾 950DT 是华为面向 AI 新阶段推出的旗舰算...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-22 15:48:21",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "支持侧载！华为 MateBook 鸿蒙电脑获 HarmonyOS 7.0.0.136 升级，允许安装非应用市场 App",
+      "link": "https://www.ithome.com/1/045/994.htm",
+      "summary": "IT之家 12 月 22 日消息，华为官方今日发布多款 MateBook 鸿蒙电脑的版本升级说明，宣布 MateBook Pro、MateBook Fold 非凡大师、MateBook 14 鸿蒙版、MateBook Pro S 等系列推送了 HarmonyOS 7.0.0.136SP7 升级。▲ IT之家图赏：华为 MateBook 14 鸿蒙版实拍值得一提的是，新版本支持了侧载能力，允许来自非...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-22 15:47:22",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family....",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "region": "us",
+      "pubDate": "2026-12-22 15:45:15",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "黄仁勋：已将英伟达接班人规划写成文件，为董事会选出下一任 CEO 创造条件",
+      "link": "https://www.ithome.com/1/045/993.htm",
+      "summary": "IT之家 12 月 22 日消息，英伟达 CEO 黄仁勋近日接受《No PriorsPod》播客专访，这是他复任英伟达 CEO 后首次接受专访。黄仁勋这次谈到了英伟达的接班人计划。他称这项计划的核心并不是提前选出新一任 CEO，而是为董事会创造条件，使其在时机成熟时，能选出最适合领导英伟达 10 至 20 年的人选。理想状态下，下一任 CEO 应该来自英伟达内部，但董事会也应考虑外部候选人。黄仁勋...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-22 15:40:56",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "专家倡议动力电池“谁定义、谁兜底”，车企应承担最终质量责任",
+      "link": "https://www.ithome.com/1/045/992.htm",
+      "summary": "IT之家 12 月 22 日消息，今日，“2026 新能源汽车安全标准与信任共建研讨会”在北京举行，由新华社中国经济信息社主办。此次会议围绕新能源汽车安全标准、智能驾驶权责划分及动力电池全生命周期安全展开讨论，动力电池安全责任划分成为焦点议题。中国工程院院士陈清泉在会上指出，动力电池安全需要压实全链条责任，整车企业与电池企业要共同筑牢安全防线，打破责任壁垒。北京理工大学机械与车辆学院副教授刘鹏表示...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-22 15:33:53",
+      "category": "auto",
+      "thumbnail": ""
+    },
+    {
+      "title": "部分账号批量生产、投放阿尔法 T7 结构化失实内容，极狐法务部声明将启平台协查及法律处置程序",
+      "link": "https://www.ithome.com/1/045/991.htm",
+      "summary": "IT之家 12 月 22 日消息，极狐法务部今日发布严正声明，称近期发现部分网络账号围绕“极狐阿尔法 T7 缺点、通病”等问题词，在短期内集中发布大量标题和结构高度雷同的文章，个别文章甚至残留“第 5 篇物料显示”等编辑痕迹。同时，相关账号通过带有 FAQ 字样的标题，批量生产、投放结构化失实内容。极狐法务部表示，上述行为已超出正常用户评价和信息传播范畴。目前，公司已完成相关证据固定，并启动平台协...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-22 15:32:18",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "AI 订阅太贵催生算力黑市：200 美元年费账号仅卖 3 美元，初创公司损失超 4100 万美元",
+      "link": "https://www.ithome.com/1/045/990.htm",
+      "summary": "IT之家 12 月 22 日消息，随着 AI 使用成本持续上涨，围绕 AI 模型访问权限和 Token 额度的盗取、倒卖行为也催生了地下交易市场。据彭博社今日报道，科技咨询公司 Eight Arms Intelligence 最新研究显示，仅 Plati.Market 和 GGSel 这两个线上交易平台，AI 初创公司因账号倒卖遭受的损失就已至少达到 4,100 万美元（IT之家注：现汇率约合 2...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-22 15:29:57",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "苹果教你如何保养 iPhone Duo：别撕内屏自带膜",
+      "link": "https://www.ithome.com/1/045/989.htm",
+      "summary": "IT之家 12 月 22 日消息，苹果近日在官网更新支持文档，向用户介绍 iPhone Duo 折叠屏手机的保养方法，其中给了不少内屏和铰链的保养建议。IT之家附该文档核心内容如下：如何让 iPhone Duo 保持清洁如果您的 iPhone Duo 沾上了液体或沙子、砂砾等颗粒物，请用柔软、不起毛的布（如干净的 Apple 抛光布）将其擦掉。尽可能避免让 iPhone Duo 接触肥皂、洗涤剂、...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-22 15:27:38",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "OPPO Pad 5 Pro 平板颜色命名变更，晨曦金 / 摩卡棕 / 莫奈紫改为金色 / 棕色 / 紫色",
+      "link": "https://www.ithome.com/1/045/988.htm",
+      "summary": "IT之家 12 月 22 日消息，今年 4 月，OPPO Pad 5 Pro 平板正式发布，该机配备 13.2 英寸 3.4K 原彩屏、搭载第五代骁龙 8 至尊版芯片、内置 13380mAh 大电池，售价 4299 元起。京东 OPPO Pad 5 Pro 标价 4299 元起领 500 元券OPPO 官网及京东商品详情页显示，该平板提供三款配色。IT之家注意到，OPPO 京东自营旗舰店发布说明，...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-22 15:26:20",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
+      "link": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+      "summary": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me....",
+      "source": "Ars Technica",
+      "sourceKey": "arstechnica",
+      "region": "us",
+      "pubDate": "2026-12-22 15:22:25",
+      "category": "other",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink-500x500.jpg"
+    },
+    {
+      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+      "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+      "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety feature...",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "region": "us",
+      "pubDate": "2026-12-22 15:19:40",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "Are we in the middle of the next crypto war?",
+      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encrypt...",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "region": "us",
+      "pubDate": "2026-12-22 15:00:00",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "Cheap stuff that doesn’t suck, take 4",
+      "link": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
+      "summary": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here...",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "region": "us",
+      "pubDate": "2026-12-22 14:44:11",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
+      "link": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
+      "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you....",
+      "source": "Ars Technica",
+      "sourceKey": "arstechnica",
+      "region": "us",
+      "pubDate": "2026-12-22 14:12:21",
+      "category": "other",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238095372-500x500.jpg"
+    },
+    {
+      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+      "link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+      "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks a...",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "region": "us",
+      "pubDate": "2026-12-22 14:09:36",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+      "link": "https://www.qbitai.com/2026/12/518871.html",
+      "summary": "允悲！...",
+      "source": "量子位",
+      "sourceKey": "qbitai",
+      "region": "cn",
+      "pubDate": "2026-12-22 14:06:26",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut....",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "region": "us",
+      "pubDate": "2026-12-22 13:33:18",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on De...",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "region": "us",
+      "pubDate": "2026-12-22 13:27:18",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "心衰大药II期市场预期走弱、年内股价近腰斩，信立泰拿“青苗”BD讲新故事",
+      "link": "https://www.tmtpost.com/8249666.html",
+      "summary": "公司年内累计跌幅约45%，而压制市场情绪的，很大一部分来自此前心衰管线JK07不及预期的II期临床数据。...",
+      "source": "钛媒体",
+      "sourceKey": "tmt",
+      "region": "cn",
+      "pubDate": "2026-12-22 13:24:57",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+      "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technolog...",
+      "source": "MIT Tech Review",
+      "sourceKey": "mit-tech",
+      "region": "us",
+      "pubDate": "2026-12-22 13:10:00",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "Xbox is down, stopping users from signing in and playing games",
+      "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox su...",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "region": "us",
+      "pubDate": "2026-12-22 13:07:33",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "The Arc browser is dead. It’s also everywhere",
+      "link": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+      "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser wit...",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "region": "us",
+      "pubDate": "2026-12-22 13:00:00",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+      "link": "https://www.qbitai.com/2026/12/518852.html",
+      "summary": "",
+      "source": "量子位",
+      "sourceKey": "qbitai",
+      "region": "cn",
+      "pubDate": "2026-12-22 12:54:47",
+      "category": "robot",
+      "thumbnail": ""
+    },
+    {
+      "title": "中国智能硬件出海，如何从15万条评价里找到新生意？｜出海爆品先知",
+      "link": "https://www.tmtpost.com/8249679.html",
+      "summary": "15万条亚马逊用户评价里，只有3条提到水面清洁。泳池机器人厂商为什么花了100多天验证这个需求？...",
+      "source": "钛媒体",
+      "sourceKey": "tmt",
+      "region": "cn",
+      "pubDate": "2026-12-22 12:32:25",
+      "category": "robot",
+      "thumbnail": ""
+    },
+    {
+      "title": "The danger in Surprise",
+      "link": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
+      "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a state...",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "region": "us",
+      "pubDate": "2026-12-22 12:30:00",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
+      "link": "https://www.wired.com/story/the-best-android-tablets/",
+      "summary": "Whether you need a portable, around-the-house entertainment center or a full-on laptop replacement, these are the best Android tablets....",
+      "source": "Wired",
+      "sourceKey": "wired",
+      "region": "us",
+      "pubDate": "2026-12-22 12:30:00",
+      "category": "ai",
+      "thumbnail": "https://media.wired.com/photos/6a7ca94984d83aba841afc00/master/pass/The-Best-Android-Tablets.jpg"
+    },
+    {
+      "title": "硬刚OpenAI！Claude 5.6双模型齐发，为何越强越受争议？",
+      "link": "https://www.tmtpost.com/8249438.html",
+      "summary": "Claude 5.6双模型发布，为何反遭全网退订？...",
+      "source": "钛媒体",
+      "sourceKey": "tmt",
+      "region": "cn",
+      "pubDate": "2026-12-22 12:13:54",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "The smart home in 2026 was all talk",
+      "link": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+      "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but...",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "region": "us",
+      "pubDate": "2026-12-22 12:00:00",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "I Don’t Have to Touch My Toilet, and Neither Should You",
+      "link": "https://www.wired.com/story/i-dont-have-to-touch-my-toilet-and-neither-should-you/",
+      "summary": "Once you get used to a heated seat, auto-flush, and a kick-to-open lid, going back to a regular toilet is a bummer....",
+      "source": "Wired",
+      "sourceKey": "wired",
+      "region": "us",
+      "pubDate": "2026-12-22 12:00:00",
+      "category": "other",
+      "thumbnail": "https://media.wired.com/photos/6b25c1802dbf0de9921ce1ca/master/pass/gear_smart_toilet.jpg"
+    },
+    {
+      "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+      "link": "https://www.qbitai.com/2026/12/518834.html",
+      "summary": "WALL-B具身通用模型撑起复杂任务...",
+      "source": "量子位",
+      "sourceKey": "qbitai",
+      "region": "cn",
+      "pubDate": "2026-12-22 11:40:54",
+      "category": "robot",
+      "thumbnail": ""
+    },
+    {
+      "title": "DeepSeek 包揽 OpenRouter 周榜前三，新模型首周调用量达 110 万亿 Token",
+      "link": "https://www.oschina.net/news/504473",
+      "summary": "根据 OpenRouter 数据测算，12 月 14 日至 20 日，OpenRouter 平台处理了 308 万亿 Token，环比增长 23.20%。其中，12 月 14 日更新的 DeepSeek V4.1 Flash 1214 首周处理 110 万亿 Token，占平台当周总量的 35.7%，排名第一。 排在它后面的是 DeepSeek 自己的旧版本：V4.1 Flash 1017 处理 ...",
+      "source": "开源中国",
+      "sourceKey": "oschina",
+      "region": "cn",
+      "pubDate": "2026-12-22 11:40:19",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
+      "link": "https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/",
+      "summary": "Free charging at the office can be a nice perk. But if you abuse it, you may face the passive-aggressive wrath of your coworkers....",
+      "source": "Wired",
+      "sourceKey": "wired",
+      "region": "us",
+      "pubDate": "2026-12-22 11:30:00",
+      "category": "other",
+      "thumbnail": "https://media.wired.com/photos/6b28725e84db291840823ab1/master/pass/GettyImages-2159481801.jpg"
+    },
+    {
+      "title": "The USAID Files Are Turning Into a Debacle for the Trump Administration",
+      "link": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/",
+      "summary": "A judge has temporarily blocked the government from dumping more internal USAID records online—but lawyers in related cases say what’s already been released undermines government claims....",
+      "source": "Wired",
+      "sourceKey": "wired",
+      "region": "us",
+      "pubDate": "2026-12-22 11:15:00",
+      "category": "ai",
+      "thumbnail": "https://media.wired.com/photos/6b2078e2ed53b98c1d9d242c/master/pass/politics_usaid_lawsuits_files.jpg"
+    },
+    {
+      "title": "移远开发者专访 | 物联之外，静待花开",
+      "link": "https://www.oschina.net/news/504472",
+      "summary": "活泼、沉稳，看似两个相斥的词，同时出现在眼前这位孩子身上——她叫沈欣雨，重庆智能工程职业学院大二在读，也是物联网设计国赛“智能铁路除冰巡检系统”的作者。 她说，有时真的很羡慕那些周末可以和小姐妹、小男友一起逛街的同学，校实训室的灯，往往亮着孤独。 “但当我们将作品最终递交给组委会后，那一晚的牛油火锅......",
+      "source": "开源中国",
+      "sourceKey": "oschina",
+      "region": "cn",
+      "pubDate": "2026-12-22 11:01:15",
+      "category": "other",
+      "thumbnail": ""
     },
     {
       "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
@@ -25,6 +498,28 @@
       "thumbnail": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg"
     },
     {
+      "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
+      "link": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
+      "summary": "The far-right movement suffered serious blows in 2026. Rather than slink away, they’re resurrecting an old standby that inspired Trumpism in the first place....",
+      "source": "Wired",
+      "sourceKey": "wired",
+      "region": "us",
+      "pubDate": "2026-12-22 11:00:00",
+      "category": "other",
+      "thumbnail": "https://media.wired.com/photos/6b1c8f1b2209bfc9366f5ba9/master/pass/politics_far_right_hard_year_2027.jpg"
+    },
+    {
+      "title": "硬折扣赛道，开启巷战？",
+      "link": "https://www.tmtpost.com/8249337.html",
+      "summary": "硬折扣超市，加速开店...",
+      "source": "钛媒体",
+      "sourceKey": "tmt",
+      "region": "cn",
+      "pubDate": "2026-12-22 10:47:36",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
       "title": "Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn",
       "link": "https://www.wired.com/review/amflow-tl-carbon/",
       "summary": "The Avinox motor delivers incredibly natural power, and the bike is stocked with a shocking number of premium and customizable components, given its price....",
@@ -36,13 +531,68 @@
       "thumbnail": "https://media.wired.com/photos/6b2990fe15d0309a57baf0e1/master/pass/Review--Amflow-TL-Carbon-Electric-Mountain-Bike.jpg"
     },
     {
-      "title": "Meta Muses can now talk to each other",
-      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, ...",
-      "source": "The Verge",
-      "sourceKey": "theverge",
-      "region": "us",
-      "pubDate": "2026-12-22 10:41:22",
+      "title": "AI写歌五分钟一首，音乐工业链条里谁的岗位被偷了？",
+      "link": "https://www.tmtpost.com/8249319.html",
+      "summary": "AI消灭手艺人？...",
+      "source": "钛媒体",
+      "sourceKey": "tmt",
+      "region": "cn",
+      "pubDate": "2026-12-22 10:40:32",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "雷军赶上AI大模型的末班车",
+      "link": "https://www.tmtpost.com/8248849.html",
+      "summary": "罗福莉的模型，雷军的家底。...",
+      "source": "钛媒体",
+      "sourceKey": "tmt",
+      "region": "cn",
+      "pubDate": "2026-12-22 10:40:19",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "刚刚！OpenAI发布GPT-Ada：从零造芯片，1亿算力省7200万",
+      "link": "https://www.tmtpost.com/8248846.html",
+      "summary": "AI从零设计RISC-V CPU！...",
+      "source": "钛媒体",
+      "sourceKey": "tmt",
+      "region": "cn",
+      "pubDate": "2026-12-22 10:40:16",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "全网最不吃压力的Personal Agent出现了",
+      "link": "https://www.tmtpost.com/8248038.html",
+      "summary": "需求反复横跳，它一次没崩...",
+      "source": "钛媒体",
+      "sourceKey": "tmt",
+      "region": "cn",
+      "pubDate": "2026-12-22 10:40:15",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "谁能吃到最大的“追觅红利”？",
+      "link": "https://www.tmtpost.com/8249502.html",
+      "summary": "京东、石头、科沃斯各怀心思。...",
+      "source": "钛媒体",
+      "sourceKey": "tmt",
+      "region": "cn",
+      "pubDate": "2026-12-22 10:40:13",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "海和药物二闯IPO：旧题未解",
+      "link": "https://www.tmtpost.com/8248869.html",
+      "summary": "海和如何能把药卖成生意。...",
+      "source": "钛媒体",
+      "sourceKey": "tmt",
+      "region": "cn",
+      "pubDate": "2026-12-22 10:40:11",
       "category": "other",
       "thumbnail": ""
     },
@@ -80,17 +630,6 @@
       "thumbnail": ""
     },
     {
-      "title": "Pebble Time 2 Review: Long Battery Life and Open-Source Fun",
-      "link": "https://www.wired.com/review/pebble-time-2/",
-      "summary": "Gadgety and tactile, the calculator watch of the smartwatch world returns with weeks of battery life and endless open-source tinkering....",
-      "source": "Wired",
-      "sourceKey": "wired",
-      "region": "us",
-      "pubDate": "2026-12-22 10:00:00",
-      "category": "other",
-      "thumbnail": "https://media.wired.com/photos/6b240bfd76ab80bf72084782/master/pass/DSC_0773.jpg"
-    },
-    {
       "title": "AI in science: 5 existential questions, answered",
       "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
       "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with ...",
@@ -109,17 +648,6 @@
       "sourceKey": "mit-tech",
       "region": "us",
       "pubDate": "2026-12-22 10:00:00",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "华为第三款阔直板将至：nova 新机外观预测图曝光，有望采用三摄 + 长焦方案",
-      "link": "https://www.ithome.com/1/045/854.htm",
-      "summary": "IT之家 12 月 22 日消息，国内男子演唱组合时代少年团成员宋亚轩最新路透显示，他换上了一款白色阔直板手机，外观延续家族式横向跑道镜组设计。结合该组合是华为 nova 系列代言人来看，这款新机预计就是即将登场的华为 nova 系列阔直板手机。博主 @数码闲聊站 刚刚分享了这款阔直板手机的外观猜想图。结合路透图和过往爆料来看，这款新机有望采用三摄 + 长焦方案，并在 1 月上线。值得一提的是，这...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-22 09:56:23",
       "category": "other",
       "thumbnail": ""
     },
@@ -146,17 +674,6 @@
       "thumbnail": ""
     },
     {
-      "title": "首席玩家推出“武器蜘蛛 · 成霜”水冷散热器：3.95 英寸冷头屏、解热能力 300W，649 元",
-      "link": "https://www.ithome.com/1/045/851.htm",
-      "summary": "IT之家 12 月 22 日消息，首席玩家（1st player）现已在京东上架“武器蜘蛛 · 成霜”水冷散热器，其冷头配备了一块 3.95 英寸 LCD 磁吸屏幕，售价为 649 元，附带五年换新、漏液包赔服务。该散热器支持英特尔 LGA 1851/1700/1200/115X 以及 AMD AM5/AM4 平台，标称解热功耗为 300 W，冷头配备一块 3.95 英寸 480x480 分辨率可...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-22 09:46:45",
-      "category": "chip",
-      "thumbnail": ""
-    },
-    {
       "title": "当另一个智能体接手 AI 写的代码",
       "link": "https://www.oschina.net/doc/835",
       "summary": "一段 AI 生成的代码通过了当前测试，接手的人还能顺利修改它吗？北京大学、BOSS 直聘南北阁实验室和东南大学等团队，在这篇 29 页论文中提出 SpaghettiCodeBench，直接衡量代码库交给其他智能体之后的维护表现。第一阶段让构建智能体从空仓库开始，在 30 类任务中依次完成 41 轮累计需求，每轮重新开启上下文，代码库成为......",
@@ -168,127 +685,6 @@
       "thumbnail": ""
     },
     {
-      "title": "我国海拔最高超超临界火电项目全容量投产",
-      "link": "https://www.ithome.com/1/045/849.htm",
-      "summary": "IT之家 12 月 22 日消息，据央视新闻报道，今天（22 日），我国海拔最高超超临界火电项目 —— 华电格尔木火电项目一期 2 号机组顺利完成 168 小时试运行，实现全容量投产发电。据介绍，项目平均海拔约 2850 米，建设 2 台 660 兆瓦超超临界间接空冷火电机组。其中，1 号机组是国内首台适配高海拔、全燃高碱煤的 660 兆瓦高效超超临界深度调峰机组。IT之家注：所谓“超超临界”是指...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-22 09:39:19",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "让戴安娜穿上杯面：游戏《识质存在》上线日清合味道联动免费服装 DLC",
-      "link": "https://www.ithome.com/1/045/848.htm",
-      "summary": "IT之家 12 月 22 日消息，卡普空今日宣布旗下游戏《PRAGMATA》（识质存在）与日清合味道展开联动，上线免费服装套装 DLC。此次赠送的两套服装套装分别以合味道方便面、海鲜风味方便面为主题。而在红色主题的套装中，玩家甚至能让角色戴安娜直接穿上杯面服饰。 延伸阅读《识质存在》（PRAGMATA）是卡普空开发的一款科幻动作冒险游戏，已于 2026 年 4 月 17 日正式发售，登陆 Play...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-22 09:39:03",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "《致命躯壳 II》游戏销量突破 100 万份，计划 2027 年初推出大型更新",
-      "link": "https://www.ithome.com/1/045/847.htm",
-      "summary": "IT之家 12 月 22 日消息，开发商 Cold Symmetry 与发行商 Playstack 昨日宣布，《致命躯壳 II》游戏全球销量已经突破 100 万份。本作于今年 8 月 20 日发售，登陆 PS5、XBOX Series X|S 及 PC（Steam）平台。开发商 Cold Symmetry 表示，他们计划在 2027 年初推出下一波大型更新，具体更新内容暂未公布。IT之家注：《致命...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-22 09:38:18",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "一汽大众 CSP 高端新能源项目启动：2027 年底量产，加快电动化、智能化转型",
-      "link": "https://www.ithome.com/1/045/842.htm",
-      "summary": "IT之家 12 月 22 日消息，一汽-大众国家级领航工厂启航暨全新高端新能源项目启动仪式昨日在长春基地举行。据介绍，一汽-大众全新高端新能源项目依托 CSP 平台落地，CSP 平台计划于 2027 年 12 月 27 日启动量产，投放车型包括 B 级 SUV 纯电五座、B 级 SUV 增程五座与六座、B 级轿车及 B 级轿车增程版。IT之家注：CSP 是大众汽车集团为中国市场专属研发的下一代旗舰...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-22 09:37:02",
-      "category": "auto",
-      "thumbnail": ""
-    },
-    {
-      "title": "韩国运营商 LG U+ 推出 MOONO Phone 3 儿童专用手机，基于三星 Galaxy A17 LTE 打造",
-      "link": "https://www.ithome.com/1/045/817.htm",
-      "summary": "IT之家 12 月 22 日消息，韩国运营商 LG U+ 宣布将于 12 月 23 日在当地推出儿童专用智能手机 MOONO Phone 3。该机基于三星 Galaxy A17 LTE 手机打造，提供儿童位置查询、手机使用管理、AI 疑似有害图片提醒及教育内容服务，售价 35.2 万韩元（IT之家注：现汇率约合 1,760 元人民币）。据介绍，该机采用 LG U+ 自有角色 MOONO 专属主题，...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-22 09:30:18",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "全汉推出 U560 机箱：兼容 SSI-EEB 主板，前脸大间隙格栅 + 双 160mm 风扇",
-      "link": "https://www.ithome.com/1/045/816.htm",
-      "summary": "IT之家 12 月 22 日消息，全汉 (FSP) 近日推出了机箱新品 U560。这一型号拥有 7 条扩展槽，支持 SSI-EEB 和 E-ATX 主板，前脸配备大间隙磁吸格栅并预装 2 颗 160mm PWM ARGB 风扇，尾部也提供了 2 个 120mm 风扇位，带来良好散热效果。U560 整体采用双舱侧透设计，三维 285×463×458 (mm)，基于 0.7mm SPCC 钢板。其兼容...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-22 09:25:20",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "微星首款 27 英寸 4K 印刷 OLED 显示器 271UPJW12 开售，首发 4999 元",
-      "link": "https://www.ithome.com/1/045/814.htm",
-      "summary": "IT之家 12 月 22 日消息，微星官方今日宣布，旗下首款 27 英寸喷墨打印（IJP）OLED 显示器 ——PRO MAX OLED 271UPJW12 正式开售，首发价 4999 元（京东自营需要叠加国补）。京东微星（MSI）PRO MAX OLED 271UPJW12 27 英寸 4K 120Hz IJP 印刷 OLED 显示器 4998.9 元直达链接该产品最早于今年 7 月发布，面板由...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-22 09:17:09",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "谷歌改版 YouTube 界面引用户强烈不满：侧边栏无法折叠、常用功能难找",
-      "link": "https://www.ithome.com/1/045/813.htm",
-      "summary": "IT之家 12 月 22 日消息，据科技媒体 neowin 今天报道，谷歌时不时会对 YouTube 的界面进行更新和改版，这些改进的用户反馈通常比较负面。如今谷歌再度对 YouTube 进行界面调整，将侧边栏改为不能折叠，占用原本用于展示视频缩略图的宝贵空间。导航选项也经过重新编排，一些原本能直接点到的功能如今被放在二级菜单，部分用户还发现侧边栏按钮新增了鼠标悬停动画。IT之家从原报道获悉，一些...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-22 09:16:06",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "电网，正在重新划分中国重卡的市场版图",
-      "link": "https://www.tmtpost.com/8248651.html",
-      "summary": "卖车的想留住客户，卖电的想让谁都进来...",
-      "source": "钛媒体",
-      "sourceKey": "tmt",
-      "region": "cn",
-      "pubDate": "2026-12-22 09:15:03",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "车企等不了智驾赚慢钱",
-      "link": "https://www.tmtpost.com/8248829.html",
-      "summary": "谁在为智驾付费买单？...",
-      "source": "钛媒体",
-      "sourceKey": "tmt",
-      "region": "cn",
-      "pubDate": "2026-12-22 09:15:02",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "科沃斯这一年，从71.6倍到七成",
-      "link": "https://www.tmtpost.com/8248847.html",
-      "summary": "一年前暴涨7160%，一年后跌去七成。...",
-      "source": "钛媒体",
-      "sourceKey": "tmt",
-      "region": "cn",
-      "pubDate": "2026-12-22 09:15:00",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
       "title": "AI 重写的科学软件算得准吗？",
       "link": "https://www.oschina.net/doc/834",
       "summary": "科学软件能够启动、界面正常、输入输出格式正确，算出来的结果就可靠吗？卡内基梅隆大学的 Yuyang Wu 等人与多所高校合作，在这篇 22 页论文中提出 SciProgramBench，把软件功能与科学计算正确性分开检验。基准选取六个领域的 25 款真实科学软件，包括命令行工具、Python 库和桌面应用，要求编程智能体从空仓库和公开文档......",
@@ -297,72 +693,6 @@
       "region": "cn",
       "pubDate": "2026-12-22 09:00:06",
       "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "DDR5降价，真假难辨：一位内存测试老兵做起质量验证生意",
-      "link": "https://www.tmtpost.com/8249159.html",
-      "summary": "“价格下跌未必意味着采购风险降低。”对渠道商而言，高价库存需消化，新进低价货源需辨真假与质量；对终端企业来说，采购成本固然重要，但隐性缺陷可能在进入服务器或数据中心后才暴露。...",
-      "source": "钛媒体",
-      "sourceKey": "tmt",
-      "region": "cn",
-      "pubDate": "2026-12-22 08:39:43",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "零一万物告别基模两年后，李开复把筹码押到老板桌上",
-      "link": "https://www.tmtpost.com/8249289.html",
-      "summary": "绕开了千亿美元级别的基模军备竞赛，零一万物没有走进轻松的避风港。...",
-      "source": "钛媒体",
-      "sourceKey": "tmt",
-      "region": "cn",
-      "pubDate": "2026-12-22 08:39:02",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "重回世界第一：中国音乐模型赢了Suno",
-      "link": "https://www.tmtpost.com/8248957.html",
-      "summary": "AI音乐榜首再度易主。...",
-      "source": "钛媒体",
-      "sourceKey": "tmt",
-      "region": "cn",
-      "pubDate": "2026-12-22 08:38:14",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "【Fintech 周报】互金协会通报8平台网络营销整改不到位；四部门拟建立保险车型风险分级制度",
-      "link": "https://www.tmtpost.com/8249288.html",
-      "summary": "宜信案实控人等被批准逮捕；中山农商行及10家支行合计被罚595万元；支付牌照缩至150张；贵州四地市级农商行集中获批开业；黑龙江农商行获批筹建；招行迎近十年首位专职董秘；工商银行全额赎回500亿元二级资本债；张道明获批出任人保再保董事长；元保Q3财营收同比增24%；数字人民币身份DCID正式上线；英国央行发布英镑稳定币最终监管框架。...",
-      "source": "钛媒体",
-      "sourceKey": "tmt",
-      "region": "cn",
-      "pubDate": "2026-12-22 08:37:25",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "换模型容易，难的是长出下一个红果",
-      "link": "https://www.tmtpost.com/8248476.html",
-      "summary": "寻找下一个红果...",
-      "source": "钛媒体",
-      "sourceKey": "tmt",
-      "region": "cn",
-      "pubDate": "2026-12-22 08:29:25",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "河南10美元一克拉钻石，干翻百年巨头戴比尔斯",
-      "link": "https://www.tmtpost.com/8248542.html",
-      "summary": "钻石恒久远，河南五天产...",
-      "source": "钛媒体",
-      "sourceKey": "tmt",
-      "region": "cn",
-      "pubDate": "2026-12-22 08:29:22",
-      "category": "other",
       "thumbnail": ""
     },
     {
@@ -396,39 +726,6 @@
       "region": "cn",
       "pubDate": "2026-12-22 08:13:00",
       "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "第一批靠智能体赚钱的人，后来怎么样了？",
-      "link": "https://www.tmtpost.com/8248473.html",
-      "summary": "商店关了，顾客跟谁走？...",
-      "source": "钛媒体",
-      "sourceKey": "tmt",
-      "region": "cn",
-      "pubDate": "2026-12-22 07:50:29",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "开源组织权限底座 OrgAuth 1.0.0-rc14 发布，给业务系统和 AI Agent 一套共用的权限判定",
-      "link": "https://www.oschina.net/news/504456",
-      "summary": "OrgAuth 1.0.0-rc14 发布：开源组织权限底座，给业务系统和 AI Agent 一套共用的权限判定 当 AI Agent 开始查数据、调接口、发邮件，企业遇到的第一个问题往往不是模型能力，而是权限：它代表谁？能看哪些行、哪些字段？能调用哪些工具？如果被重试、被诱导，或者用户调岗了，怎么保证它不多做、不越权？出了事，又拿什么......",
-      "source": "开源中国",
-      "sourceKey": "oschina",
-      "region": "cn",
-      "pubDate": "2026-12-22 07:49:29",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "MyPanel v2.1发布，新增内网穿透功能，本地网站直接外网访问！",
-      "link": "https://www.oschina.net/news/504454",
-      "summary": "MyPanel 是一款面向 Windows 10 和 Windows 11 的开源本地开发环境管理面板，支持集中管理网站、运行环境、Web 服务器及数据库，同时支持 AI 编程助手接入。 MyPanel v2.1.1 已发布，支持内网穿透功能，可将本地网站通过临时 HTTPS 地址开放给外网访问。 内网穿透功能 基于 Cloudflare Tunnel 实现外网访问，无需自行购买......",
-      "source": "开源中国",
-      "sourceKey": "oschina",
-      "region": "cn",
-      "pubDate": "2026-12-22 07:00:06",
-      "category": "ai",
       "thumbnail": ""
     },
     {
@@ -509,61 +806,6 @@
       "thumbnail": ""
     },
     {
-      "title": "2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！",
-      "link": "https://www.qbitai.com/2026/12/518701.html",
-      "summary": "12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。...",
-      "source": "量子位",
-      "sourceKey": "qbitai",
-      "region": "cn",
-      "pubDate": "2026-12-22 03:36:11",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓",
-      "link": "https://www.qbitai.com/2026/12/518693.html",
-      "summary": "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。...",
-      "source": "量子位",
-      "sourceKey": "qbitai",
-      "region": "cn",
-      "pubDate": "2026-12-22 03:30:30",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？",
-      "link": "https://www.qbitai.com/2026/12/518687.html",
-      "summary": "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。...",
-      "source": "量子位",
-      "sourceKey": "qbitai",
-      "region": "cn",
-      "pubDate": "2026-12-22 03:25:17",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House v...",
-      "source": "The Verge",
-      "sourceKey": "theverge",
-      "region": "us",
-      "pubDate": "2026-12-21 23:05:26",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "Congress approves warrantless surveillance — but swears change is coming",
-      "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-      "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets t...",
-      "source": "The Verge",
-      "sourceKey": "theverge",
-      "region": "us",
-      "pubDate": "2026-12-21 22:37:01",
-      "category": "chip",
-      "thumbnail": ""
-    },
-    {
       "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
       "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
       "summary": "A clever workaround strips AI summaries while preserving useful search tools....",
@@ -584,17 +826,6 @@
       "pubDate": "2026-12-21 21:55:48",
       "category": "ai",
       "thumbnail": ""
-    },
-    {
-      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-      "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-      "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI....",
-      "source": "Wired",
-      "sourceKey": "wired",
-      "region": "us",
-      "pubDate": "2026-12-21 21:52:38",
-      "category": "ai",
-      "thumbnail": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg"
     },
     {
       "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
@@ -619,17 +850,6 @@
       "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-500x500-1797888404.jpg"
     },
     {
-      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-      "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has V...",
-      "source": "The Verge",
-      "sourceKey": "theverge",
-      "region": "us",
-      "pubDate": "2026-12-21 21:42:20",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
       "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
       "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
       "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune....",
@@ -648,17 +868,6 @@
       "sourceKey": "techcrunch",
       "region": "us",
       "pubDate": "2026-12-21 21:35:40",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-      "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-      "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles....",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "region": "us",
-      "pubDate": "2026-12-21 21:31:09",
       "category": "ai",
       "thumbnail": ""
     },
@@ -685,17 +894,6 @@
       "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-500x500-1797884939.jpg"
     },
     {
-      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-      "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
-      "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mi...",
-      "source": "The Verge",
-      "sourceKey": "theverge",
-      "region": "us",
-      "pubDate": "2026-12-21 20:50:41",
-      "category": "space",
-      "thumbnail": ""
-    },
-    {
       "title": "Reflection AI opens access to Beam 2.0 Base, allowing approved enterprises to build and own custom post-trained models",
       "link": "https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models",
       "summary": "Reflection AI, the New York City-headquartered startup that's so-far made a name for itself training and releasing open source AI language models optimized for token efficiency (reduced verbosity, and...",
@@ -718,28 +916,6 @@
       "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-500x500.jpg"
     },
     {
-      "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
-      "link": "https://www.wired.com/story/best-tech-gifts-2026/",
-      "summary": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year....",
-      "source": "Wired",
-      "sourceKey": "wired",
-      "region": "us",
-      "pubDate": "2026-12-21 20:15:00",
-      "category": "other",
-      "thumbnail": "https://media.wired.com/photos/6ac974ffd996135719f573b5/master/pass/9%20WIRED-Approved%20Gifts%20for%20the%20Techie%20in%20Your%20Life%20102026%20top%20art%20source%20Amazon.jpg"
-    },
-    {
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance....",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "region": "us",
-      "pubDate": "2026-12-21 20:14:47",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
       "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
       "link": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
       "summary": "Anthropic just launched updated versions of its flagship AI language model and mid-tier counterpart: Claude Opus 5.6 and Claude Sonnet 5.6.Read more...",
@@ -747,17 +923,6 @@
       "sourceKey": "venturebeat",
       "region": "us",
       "pubDate": "2026-12-21 19:55:50",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "summary": "Pricing will remain the same for both models....",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "region": "us",
-      "pubDate": "2026-12-21 19:30:00",
       "category": "ai",
       "thumbnail": ""
     },
@@ -784,17 +949,6 @@
       "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2017/04/13-230-500x500.jpg"
     },
     {
-      "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
-      "link": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
-      "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms....",
-      "source": "Ars Technica",
-      "sourceKey": "arstechnica",
-      "region": "us",
-      "pubDate": "2026-12-21 19:08:04",
-      "category": "other",
-      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2199394726-500x500.jpg"
-    },
-    {
       "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
       "link": "https://spectrum.ieee.org/career",
       "summary": "For engineering graduates and experienced professionals alike, finding the right career opportunity often depends on access to employers, professional networks, and information about international job...",
@@ -802,17 +956,6 @@
       "sourceKey": "ieee",
       "region": "us",
       "pubDate": "2026-12-21 19:00:02",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about th...",
-      "source": "The Verge",
-      "sourceKey": "theverge",
-      "region": "us",
-      "pubDate": "2026-12-21 19:00:00",
       "category": "ai",
       "thumbnail": ""
     },
@@ -828,105 +971,6 @@
       "thumbnail": ""
     },
     {
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mecha...",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "region": "us",
-      "pubDate": "2026-12-21 18:13:37",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
-      "link": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
-      "summary": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028....",
-      "source": "Wired",
-      "sourceKey": "wired",
-      "region": "us",
-      "pubDate": "2026-12-21 18:11:26",
-      "category": "ai",
-      "thumbnail": "https://media.wired.com/photos/6b2934e6d2b3ff66d6b4a52a/master/pass/2026-12-19T011444Z_1613251283_RC2PAPADXHLZ_RTRMADP_3_USA-TURNING-POINT.jpg"
-    },
-    {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test....",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "region": "us",
-      "pubDate": "2026-12-21 18:05:35",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-      "link": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
-      "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’...",
-      "source": "The Verge",
-      "sourceKey": "theverge",
-      "region": "us",
-      "pubDate": "2026-12-21 17:57:29",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models....",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "region": "us",
-      "pubDate": "2026-12-21 17:42:29",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-      "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-      "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the ...",
-      "source": "The Verge",
-      "sourceKey": "theverge",
-      "region": "us",
-      "pubDate": "2026-12-21 17:22:16",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "We may have spotted a cluster of the Universe's first stars",
-      "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
-      "summary": "The earliest stars were built with little beyond hydrogen and helium....",
-      "source": "Ars Technica",
-      "sourceKey": "arstechnica",
-      "region": "us",
-      "pubDate": "2026-12-21 16:54:31",
-      "category": "other",
-      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1-500x500-1797870479.jpeg"
-    },
-    {
-      "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-      "link": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
-      "summary": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers....",
-      "source": "Wired",
-      "sourceKey": "wired",
-      "region": "us",
-      "pubDate": "2026-12-21 16:23:31",
-      "category": "ai",
-      "thumbnail": "https://media.wired.com/photos/6b2951c335de1bf6a27a2c11/master/pass/Security_Suspected%20ShinyHunters%20Hacker%20Accused%20of%20Hiring%20a%20Hitman%20to%20Kill%20a%20Top%20Security%20Researcher_v1.png.jpg"
-    },
-    {
-      "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
-      "link": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
-      "summary": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech....",
-      "source": "Ars Technica",
-      "sourceKey": "arstechnica",
-      "region": "us",
-      "pubDate": "2026-12-21 16:00:33",
-      "category": "other",
-      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/MAS21034-500x500.jpg"
-    },
-    {
       "title": "Agentic AI is rewriting the economics of AI infrastructure",
       "link": "https://venturebeat.com/infrastructure/agentic-ai-is-rewriting-the-economics-of-ai-infrastructure",
       "summary": "Presented by NutanixRead more...",
@@ -934,28 +978,6 @@
       "sourceKey": "venturebeat",
       "region": "us",
       "pubDate": "2026-12-21 16:00:00",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-      "link": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
-      "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share...",
-      "source": "The Verge",
-      "sourceKey": "theverge",
-      "region": "us",
-      "pubDate": "2026-12-21 15:45:26",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "The AirPods Max 2 are still down to their lowest price",
-      "link": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-      "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are...",
-      "source": "The Verge",
-      "sourceKey": "theverge",
-      "region": "us",
-      "pubDate": "2026-12-21 15:42:24",
       "category": "ai",
       "thumbnail": ""
     },
@@ -1002,17 +1024,6 @@
       "pubDate": "2026-12-21 13:10:00",
       "category": "ai",
       "thumbnail": ""
-    },
-    {
-      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-      "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-      "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness....",
-      "source": "Wired",
-      "sourceKey": "wired",
-      "region": "us",
-      "pubDate": "2026-12-21 12:00:00",
-      "category": "ai",
-      "thumbnail": "https://media.wired.com/photos/6abeb0c6be4bdb85e3b4d7e4/master/pass/Artificial-NYFF-Screening-Culture.jpg"
     },
     {
       "title": "The six worst technologies of 2026",
@@ -1155,17 +1166,6 @@
       "region": "us",
       "pubDate": "2026-12-17 18:30:17",
       "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-      "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a cr...",
-      "source": "MIT Tech Review",
-      "sourceKey": "mit-tech",
-      "region": "us",
-      "pubDate": "2026-12-17 13:10:00",
-      "category": "ai",
       "thumbnail": ""
     },
     {
