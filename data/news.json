@@ -1,7 +1,381 @@
 {
-  "updateTime": "2026-12-23T14:47:08.349Z",
+  "updateTime": "2026-12-23T20:30:32.206Z",
   "total": 110,
   "news": [
+    {
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle me...",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "region": "us",
+      "pubDate": "2026-12-23 19:27:01",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "One of the most intricate planetary missions ever stung by its own complexity",
+      "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return....",
+      "source": "Ars Technica",
+      "sourceKey": "arstechnica",
+      "region": "us",
+      "pubDate": "2026-12-23 19:00:10",
+      "category": "ai",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-500x500.jpg"
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers em...",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "region": "us",
+      "pubDate": "2026-12-23 18:51:10",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+      "link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+      "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy....",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "region": "us",
+      "pubDate": "2026-12-23 18:47:35",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "summary": "Without good prompts, AI writes too many words too quickly....",
+      "source": "Ars Technica",
+      "sourceKey": "arstechnica",
+      "region": "us",
+      "pubDate": "2026-12-23 18:30:32",
+      "category": "ai",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-500x500-1798048689.jpg"
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them....",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "region": "us",
+      "pubDate": "2026-12-23 18:12:10",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "Hundreds of papers include randomly generated data",
+      "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "summary": "Only a subset of cases present the random data as genuine, though....",
+      "source": "Ars Technica",
+      "sourceKey": "arstechnica",
+      "region": "us",
+      "pubDate": "2026-12-23 17:50:51",
+      "category": "other",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-500x500.jpg"
+    },
+    {
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "summary": "Feared China crackdown on rare earths could slow chip production globally....",
+      "source": "Ars Technica",
+      "sourceKey": "arstechnica",
+      "region": "us",
+      "pubDate": "2026-12-23 17:22:03",
+      "category": "other",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-500x500-1798041046.jpg"
+    },
+    {
+      "title": "Roku's home screen is recommending Fox apps following acquisition",
+      "link": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+      "summary": "Users can opt out of recommendations....",
+      "source": "Ars Technica",
+      "sourceKey": "arstechnica",
+      "region": "us",
+      "pubDate": "2026-12-23 17:20:38",
+      "category": "other",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-500x500.jpg"
+    },
+    {
+      "title": "Vercel's AI agent skill installer can pull malicious code while its directory shows three passing security audits",
+      "link": "https://venturebeat.com/security/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added",
+      "summary": "An AI agent skill listed on Vercel's skills.sh still showed three passing security audits nearly five hours after a GitHub commit added malicious code.Read more...",
+      "source": "VentureBeat",
+      "sourceKey": "venturebeat",
+      "region": "us",
+      "pubDate": "2026-12-23 17:13:29",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "The problem with crop-based jet fuel",
+      "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, ...",
+      "source": "MIT Tech Review",
+      "sourceKey": "mit-tech",
+      "region": "us",
+      "pubDate": "2026-12-23 17:00:00",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "See the data behind our investigation of deaths at the border",
+      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review...",
+      "source": "MIT Tech Review",
+      "sourceKey": "mit-tech",
+      "region": "us",
+      "pubDate": "2026-12-23 17:00:00",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez kn...",
+      "source": "MIT Tech Review",
+      "sourceKey": "mit-tech",
+      "region": "us",
+      "pubDate": "2026-12-23 17:00:00",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+      "link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+      "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier thi...",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "region": "us",
+      "pubDate": "2026-12-23 16:46:55",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses....",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "region": "us",
+      "pubDate": "2026-12-23 16:43:29",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonpro...",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "region": "us",
+      "pubDate": "2026-12-23 16:07:21",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation....",
+      "source": "Ars Technica",
+      "sourceKey": "arstechnica",
+      "region": "us",
+      "pubDate": "2026-12-23 16:01:07",
+      "category": "ai",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-500x500.jpg"
+    },
+    {
+      "title": "2026, shipped",
+      "link": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
+      "summary": "I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retr...",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "region": "us",
+      "pubDate": "2026-12-23 16:00:00",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "索尼 PS5 越狱攻至 14.23 固件：最快 20 秒完成破解，lNino 已开源",
+      "link": "https://www.ithome.com/1/046/604.htm",
+      "summary": "IT之家 12 月 23 日消息，索尼 PS5 主机越狱迎来最新进展。据 Videocardz 今日报道，开发者 BreadJS、Ascend 和 GK1899 发布了一款名为 ElNino 的 WebKit 漏洞利用工具，支持 PS5 固件 14.00、14.10、14.22 和 14.23。演示视频显示，其越狱过程最快约 20 秒即可完成，并能开启系统调试功能、运行 ELF 格式的自制程序。值...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-23 15:59:57",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "微信鸿蒙版 App 获 8.0.25.32 邀测升级，观看竖屏视频阔直板设备支持沉浸显示",
+      "link": "https://www.ithome.com/1/046/603.htm",
+      "summary": "IT之家 12 月 23 日消息，微信鸿蒙版 App 在华为应用市场（App Gallery）发布了 8.0.25.32 (8395040) 版本邀测升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/12/23-2027/1/22。和往常一样，本次更新的说明依旧为“修复了一些已知问题”。据博主 @伤心萨摩耶、MeoW 整理，8.0.25 版本的微信新增了如下特性：1.设置＞朋友权限新...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-23 15:52:44",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "Anthropic Claude Opus 5.6 被曝大范围拒答科研问题，遭数学家集体吐槽",
+      "link": "https://www.ithome.com/1/046/602.htm",
+      "summary": "IT之家 12 月 23 日消息，据科技媒体 The Verge 今天报道，Anthropic 本周发布 Claude Opus 5.6 和 Claude Sonnet 5.6 模型。但数学家们开始集体吐槽新模型安全防护过严，以至于无法胜任日常科研工作。Anthropic 担心，AI 可能发现人类数十年找不到的数学捷径，从而破解现代加密技术。因此这家公司对 Claude 模型在密码学、数论、计算复...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-23 15:45:09",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "小米雷军称中国手机市场“最离谱”，竞争复杂度和难度远超汽车行业",
+      "link": "https://www.ithome.com/1/046/601.htm",
+      "summary": "IT之家 12 月 23 日消息，小米创办人、董事长兼 CEO 雷军近期在访谈中谈及了手机市场和汽车市场。他直言中国手机市场是他见过“最离谱”的市场。雷军表示，苹果、三星、华为都是这个星球上的科技巨头，竞争的难度特别高。他随后谈到了中国市场，称这个市场也是自己见过的最离谱的市场 —— 六个主要的玩家，平均都在 15%、16% 的市场份额，有时候这个月高、有时候那个月高，“各领风骚”两三个月。雷军称...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-23 15:37:44",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+      "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed....",
+      "source": "Ars Technica",
+      "sourceKey": "arstechnica",
+      "region": "us",
+      "pubDate": "2026-12-23 15:34:47",
+      "category": "space",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16-500x500.jpeg"
+    },
+    {
+      "title": "摩根士丹利：预计 2050 年全球机器人硬件销售额将达 25 万亿美元",
+      "link": "https://www.ithome.com/1/046/600.htm",
+      "summary": "IT之家 12 月 23 日消息，摩根士丹利具身智能团队近日预计，全球机器人硬件销售额将从 2030 年的约 4,500 亿美元（IT之家注：现汇率约合 3.02 万亿元人民币），增至 2040 年的 8.6 万亿美元（现汇率约合 57.73 万亿元人民币），并于 2050 年达到约 25 万亿美元（现汇率约合 167.81 万亿元人民币）。届时，全球机器人年销量预计将达到 14 亿台左右，在运机...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-23 15:34:27",
+      "category": "robot",
+      "thumbnail": ""
+    },
+    {
+      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+      "link": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts....",
+      "source": "Ars Technica",
+      "sourceKey": "arstechnica",
+      "region": "us",
+      "pubDate": "2026-12-23 15:30:14",
+      "category": "chip",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-500x500.jpg"
+    },
+    {
+      "title": "小米推出米家高速水离子吹风机 2，预售 269 元",
+      "link": "https://www.ithome.com/1/046/599.htm",
+      "summary": "IT之家 12 月 23 日消息，小米推出了新一代米家高速水离子吹风机 2（IT之家附小米有品官网地址：点此购买），预售到手价 269 元，预售下单赠送气垫梳。据商品页面介绍，这款吹风机支持三重离子护发：支持双针纳米水离子润发补水，搭配 2 亿负离子 +7000 万正离子，中和静电，抚平毛糙。此外，这款吹风机搭载 11 万转 / 分钟电机，可提供 65m/s 强劲风速；采用 7 型机身，握感更舒适...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-23 15:29:51",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "上汽奥迪 App 鸿蒙版上线华为应用市场，开启公测",
+      "link": "https://www.ithome.com/1/046/598.htm",
+      "summary": "IT之家 12 月 23 日消息，上汽奥迪 App 鸿蒙公测版现已在华为应用市场（App Gallery）的应用尝鲜专区上架。该应用由上汽大众汽车有限公司开发，版本号 1.0.0，大小为 216.9MB。据介绍，上汽奥迪 App 是面向上汽奥迪客户，围绕客户全生命周期的主要交互工具，1.0 版本主要功能模块包括：发现：首发车型的 3D 数字化全景展示，新鲜热门的资讯内容，精彩丰富的福利活动，多元有...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-23 15:25:33",
+      "category": "auto",
+      "thumbnail": ""
+    },
+    {
+      "title": "全球参赛次数最多的雪佛兰克尔维特 C5.R 赛车将拍卖，曾征战 71 场比赛",
+      "link": "https://www.ithome.com/1/046/597.htm",
+      "summary": "IT之家 12 月 23 日消息，根据 Mecum Auctions 官方拍卖目录，一辆拥有丰富赛事经历的 2002 款雪佛兰 Corvette C5.R GT1 赛车即将登上拍卖会。这辆赛车的底盘编号为 007，曾参加 71 场比赛。Mecum Auctions 将于 2027 年 1 月 16 日在美国佛罗里达州基西米拍卖会上对其进行拍卖，预估价格为 125 万至 150 万美元（IT之家注：...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-23 15:19:54",
+      "category": "other",
+      "thumbnail": ""
+    },
+    {
+      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
+      "link": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
+      "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the bes...",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "region": "us",
+      "pubDate": "2026-12-23 15:15:42",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度",
+      "link": "https://www.ithome.com/1/046/596.htm",
+      "summary": "IT之家 12 月 23 日消息，在 Kimi 首款 Flash 模型 K3.2 Flash 上线次日，月之暗面发布《关于套餐额度调整的说明》，宣布取消 Kimi 老订阅套餐的周额度限制，并对所有订阅用户统一重置一周额度。根据说明，调整包含三项内容。首先，取消老套餐的周额度限制，官方承认“对老套餐的周额度设计考虑不周”。其次，新老订阅用户统一重置一周额度，回退月额度的 25%，用量不足 25% 的...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-23 15:15:34",
+      "category": "chip",
+      "thumbnail": ""
+    },
+    {
+      "title": "Claude is refusing to do a ton of math now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company fel...",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "region": "us",
+      "pubDate": "2026-12-23 15:13:22",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "漫威《复仇者联盟 5》总票房超 8.78 亿，进入 2026 年度票房榜前十",
+      "link": "https://www.ithome.com/1/046/595.htm",
+      "summary": "IT之家 12 月 23 日消息，据灯塔专业版，截至当前影片《复仇者联盟 5》总票房超 8.78 亿（含预售），进入 2026 年度票房榜前十。据IT之家今日早些时候报道，12 月 22 日接受 HUGE* Conversations 节目采访时，漫威影业总裁凯文 · 费奇（Kevin Feige）确认《复仇者联盟 6：秘密战争》（Avengers: Secret Wars）将是漫威电影宇宙（MC...",
+      "source": "IT之家",
+      "sourceKey": "ithome",
+      "region": "cn",
+      "pubDate": "2026-12-23 15:10:57",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
+      "link": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
+      "summary": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of...",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "region": "us",
+      "pubDate": "2026-12-23 15:00:00",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "Slate starts truck production, says deliveries will start in 2026",
+      "link": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+      "summary": "Now it’s time to see how many of those preorders turn into real orders....",
+      "source": "Ars Technica",
+      "sourceKey": "arstechnica",
+      "region": "us",
+      "pubDate": "2026-12-23 14:41:35",
+      "category": "other",
+      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro-500x500-1798035747.jpg"
+    },
     {
       "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
       "link": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
@@ -14,6 +388,17 @@
       "thumbnail": ""
     },
     {
+      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "link": "https://www.qbitai.com/2026/12/519073.html",
+      "summary": "从数据基座到统一训练，让具身模型更快跑起来...",
+      "source": "量子位",
+      "sourceKey": "qbitai",
+      "region": "cn",
+      "pubDate": "2026-12-23 14:10:35",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
       "title": "Friend’s AI pendant is now $999 per month",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
       "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionsh...",
@@ -21,6 +406,17 @@
       "sourceKey": "theverge",
       "region": "us",
       "pubDate": "2026-12-23 14:03:21",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "Guarding the Planet from Solar Storms",
+      "link": "https://spectrum.ieee.org/guarding-from-solar-storms",
+      "summary": "European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids from the impacts of severe solar storms. The mission...",
+      "source": "IEEE Spectrum",
+      "sourceKey": "ieee",
+      "region": "us",
+      "pubDate": "2026-12-23 14:00:01",
       "category": "ai",
       "thumbnail": ""
     },
@@ -58,13 +454,24 @@
       "thumbnail": ""
     },
     {
-      "title": "Meta is glasslighting me on smart glasses privacy",
-      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should'...",
-      "source": "The Verge",
-      "sourceKey": "theverge",
+      "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+      "link": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+      "summary": "This article is brought to you by The Lee Company.Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor ...",
+      "source": "IEEE Spectrum",
+      "sourceKey": "ieee",
       "region": "us",
-      "pubDate": "2026-12-23 12:30:00",
+      "pubDate": "2026-12-23 12:17:45",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "OpenCode 主创团队开源 Blood 编程语言：无生命周期标注、无 GC、速度极快",
+      "link": "https://www.oschina.net/news/504503/blood-lang",
+      "summary": "AI 编程工具 OpenCode 背后的团队 Anomaly 开源了系统编程语言 Blood，其代码量据官方说法达 360 万行，编译器本身用 Blood 编写并自举。 Blood 定位是「为构建任何东西而生的极快速编程语言」，编译目标为原生代码和 WebAssembly，主要包括以下特性： 内存安全没有垃圾回收器，也不需要手写生命周期标注。Blood 在编译期......",
+      "source": "开源中国",
+      "sourceKey": "oschina",
+      "region": "cn",
+      "pubDate": "2026-12-23 12:11:43",
       "category": "ai",
       "thumbnail": ""
     },
@@ -78,28 +485,6 @@
       "pubDate": "2026-12-23 12:00:55",
       "category": "ai",
       "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Permitting_Bill_Protest_Section106Coaltion-500x500.jpg"
-    },
-    {
-      "title": "Ars Technica's top video games of 2026",
-      "link": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
-      "summary": "Wait, were there games released this year that weren't GTA VI?...",
-      "source": "Ars Technica",
-      "sourceKey": "arstechnica",
-      "region": "us",
-      "pubDate": "2026-12-23 12:00:48",
-      "category": "ai",
-      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-games-2026-500x500.jpg"
-    },
-    {
-      "title": "No human in the loop",
-      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha S...",
-      "source": "The Verge",
-      "sourceKey": "theverge",
-      "region": "us",
-      "pubDate": "2026-12-23 12:00:00",
-      "category": "ai",
-      "thumbnail": ""
     },
     {
       "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
@@ -212,13 +597,24 @@
       "thumbnail": "https://media.wired.com/photos/6b29d45e25bcb3bf15035350/master/pass/Review--Bose-Lifestyle-Ultra-Speaker.jpg"
     },
     {
-      "title": "This $99 phone has a vibe-codable OS",
-      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offe...",
-      "source": "The Verge",
-      "sourceKey": "theverge",
-      "region": "us",
-      "pubDate": "2026-12-23 10:39:56",
+      "title": "开发者为什么对 Claude Code 点“拒绝”？",
+      "link": "https://www.oschina.net/doc/850",
+      "summary": "先更新分支再改代码，这次提交别带上某个文件，或者把刚才选的库换掉。开发者在 Claude Code 里按下“拒绝”时，常常还想告诉智能体下一步该怎么做。史蒂文斯理工学院和马萨诸塞大学波士顿分校的研究人员分析了 88,787 个任务和超过 114 万次工具调用，追踪开发者在哪些环节叫停操作，又怎样把任务引回自己预期的方向。在......",
+      "source": "开源中国",
+      "sourceKey": "oschina",
+      "region": "cn",
+      "pubDate": "2026-12-23 10:34:16",
+      "category": "ai",
+      "thumbnail": ""
+    },
+    {
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "link": "https://www.qbitai.com/2026/12/519067.html",
+      "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度...",
+      "source": "量子位",
+      "sourceKey": "qbitai",
+      "region": "cn",
+      "pubDate": "2026-12-23 10:32:35",
       "category": "ai",
       "thumbnail": ""
     },
@@ -256,50 +652,6 @@
       "thumbnail": ""
     },
     {
-      "title": "消息称维信诺获 8.6 代 OLED 首个客户，为机械革命供应笔记本面板",
-      "link": "https://www.ithome.com/1/046/452.htm",
-      "summary": "IT之家 12 月 23 日消息，据韩媒 The Elec 今天报道，维信诺已敲定 8.6 代 OLED 的首家客户：机械革命（MECHREVO），计划本月交付首批产品。据业内人士透露，维信诺计划本月向机械革命供应合肥 8.6 代 OLED 生产线“V5”产出的笔记本电脑显示面板。据了解，初期供货主要是为了观察市场反应，正式大规模量产计划于明年启动，据称维信诺还与机械革命就新产品设计进行磋商。据I...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-23 10:03:09",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "教育部、公安部联合发布预警，依法严厉打击以校外培训退费名义实施的电信网络诈骗",
-      "link": "https://www.ithome.com/1/046/451.htm",
-      "summary": "IT之家 12 月 23 日消息，教育部校外教育培训监管司、公安部刑事侦查局今日联合发布预警，近期有不法分子通过 iMessage 发送诈骗短信，冒充商家或行政部门名义发布虚假校外培训“退费公告”，伪造文件和公章，诱导扫码添加“客服”办理退费，实施电信网络诈骗。为切实维护广大学生和家长的权益，教育部校外教育培训监管司、公安部刑事侦查局联合对此类电信网络诈骗发布预警提示，IT之家附正文如下：教育部校...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-23 10:03:09",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "拓元AI接入PixVerse V7，登顶视频榜单的神秘模型终于揭晓！",
-      "link": "https://www.oschina.net/news/504502",
-      "summary": "近日，Artificial Analysis 视频模型榜单上出现了一个神秘名字：Kung Fu Santa Preview。登上文生视频榜第一，并列图生视频榜第一。 如今谜底揭晓：它就是拓元AI接入的新一代视频生成模型 PixVerse V7！ PixVerse V7这次主打三件事：生成速度更快、单次视频更长、画面与声音的时间控制更细。它们要解决的，正是视频创作里......",
-      "source": "开源中国",
-      "sourceKey": "oschina",
-      "region": "cn",
-      "pubDate": "2026-12-23 10:00:36",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "CounterPoint：印度智能手机出货量将连续两年下滑，2026 年预计同比下降 17%",
-      "link": "https://www.ithome.com/1/046/444.htm",
-      "summary": "IT 之家 12 月 23 日消息，据 CounterPoint 今日发布的最新预测，印度智能手机出货量预计将在 2026 年同比下降 17%，并在 2027 年进一步同比下降 4%，连续两年出现下滑。报告认为，内存成本上升将在 2027 年显著改变印度智能手机的价格结构，预计当年年初将再次出现涨价潮。低于 10,000 印度卢比（IT 之家注：现汇率约合 726.1 元人民币）的细分市场预计可忽...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-23 10:00:17",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
       "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
       "link": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
       "summary": "The latest smart glasses from the two tech giants can now host their competing AI agents. I wore both glasses in a head-to-head test. My results were mixed....",
@@ -322,39 +674,6 @@
       "thumbnail": ""
     },
     {
-      "title": "丰田回应“与日产洽谈发动机采购合作”：尚无具体合作决定，目前未考虑进行资本合作",
-      "link": "https://www.ithome.com/1/046/447.htm",
-      "summary": "IT之家 12 月 23 日消息，据日本经济新闻今日报道，丰田汽车与日产汽车正在就发动机采购合作展开谈判，双方还在考虑建立资本合作关系，丰田可能通过入股的方式成为日产股东。针对该报道，丰田发言人表示，目前没有关于双方合作的具体决定，且丰田目前并未考虑资本合作。该发言人同时表示，丰田日常会与多家企业就合作事宜进行讨论。另据路透社报道，日产汽车发言人拒绝就该报道置评，但补充道：“日产正在考虑各种可能性...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-23 09:53:19",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "高通为骁龙 X 发布 2026.12.1 显卡驱动，修正 X2 系列部分 LLM 模型性能过低问题",
-      "link": "https://www.ithome.com/1/046/446.htm",
-      "summary": "IT之家 12 月 23 日消息，Qualcomm（高通）当地时间本月 22 日为骁龙 X 平台发布了 Windows 平台的 2026.12.1 版本 Adreno GPU 驱动程序。这一版本除日常的优化游戏和其它应用表现外，还单独修正了高通骁龙 X2 系列平台在部分 LLM 模型上性能过低的问题。高通表示后续还将进一步改进其 GPU 在 AI 上的表现。2026.12.1 驱动完整更新内容如下...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-23 09:48:10",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "面壁智能发布 MiniCPM-o 5.5 全模态智能体，后续开源",
-      "link": "https://www.ithome.com/1/046/442.htm",
-      "summary": "IT之家 12 月 23 日消息，据《科创板日报》报道，面壁智能今日在 TechDay 发布 MiniCPM-o 5.5 模型，官方将其定义为原生全双工全模态智能体，计划当天稍晚开放线上体验，后续开源。据介绍，该模型采用混合专家架构（IT之家注：MoE），总参数量为 350 亿，推理时激活约 30 亿参数。该模型在上一代能边看、边听、边说的基础上，加入实时推理和工具调用。模型可以将持续感知到的画面...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-23 09:43:25",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
       "title": "陈宇森，阿里AI最锋利的矛",
       "link": "https://www.tmtpost.com/8249784.html",
       "summary": "大厂加速整合AI办公业务，从“拆分”转向“合并”，推动AI to B竞争从单点到全栈整合。...",
@@ -362,50 +681,6 @@
       "sourceKey": "tmt",
       "region": "cn",
       "pubDate": "2026-12-23 09:42:01",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "深港和粤澳跨境数据验证平台正式接通，办信用卡、申请贷款等首批跨平台应用场景将上线",
-      "link": "https://www.ithome.com/1/046/428.htm",
-      "summary": "IT之家 12 月 23 日消息，据香港金融管理局，广东省、深圳市、香港及澳门今日（12 月 23 日）共同宣布，深港跨境数据验证平台（深港平台）与粤澳跨境数据验证平台（粤澳平台）正式接通，服务全面覆盖粤港澳大湾区（大湾区）「9+2」所有城市。官方表示，深港平台与粤澳平台均采用开放式设计，可服务跨行业、多元化用例。两个平台对接后，大湾区内的银行可通过现有通道，「一点接入」深港平台或粤澳平台，验证区...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-23 09:37:05",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "首飞倒计时：北京无限宇航“太空巴士 IH-1”官宣出征",
-      "link": "https://www.ithome.com/1/046/421.htm",
-      "summary": "IT之家 12 月 23 日消息，北京无限宇航科技有限公司今日宣布，由其自主研制的“太空巴士 IH-1”在轨服务飞行器近日顺利通过出厂评审，标志着该飞行器已完成出厂前全部研制与验证工作，首飞任务正式转入发射实施阶段。后续，“太空巴士 IH-1”将运往发射场，按计划执行首次在轨飞行验证任务。据介绍，“太空巴士 IH-1”已完成鉴定级力学试验，覆盖发射、星箭分离及轨道机动等关键任务剖面；控制系统与动力...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-23 09:35:26",
-      "category": "space",
-      "thumbnail": ""
-    },
-    {
-      "title": "5 年还不够，消息称三星、SK 海力士存储芯片长期协议最长期限延长至 7 年",
-      "link": "https://www.ithome.com/1/046/402.htm",
-      "summary": "IT之家 12 月 23 日消息，据韩媒首尔经济日报今日援引业内人士消息，应主要科技客户的要求，三星电子和 SK 海力士近期已开始签署新的七年期存储芯片供应协议，或将现有的五年期合同延长两年。报道称此举表明，这些科技巨头正全力提前锁定存储器供应，将规划周期延长至 2033 年。这与此前部分预测认为“存储器短缺”可能在 2028 年结束的观点形成了反差。一位业内知情人士指出：“在允许每年续约的条款框...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-23 09:23:19",
-      "category": "chip",
-      "thumbnail": ""
-    },
-    {
-      "title": "飞利浦 27M4N8800 显示器上市：26.5\" UHD 165Hz QD-OLED，4443 元",
-      "link": "https://www.ithome.com/1/046/401.htm",
-      "summary": "IT之家 12 月 23 日消息，Philips（飞利浦）现已在电商平台销售 Evnia 27M4N8800 显示器。其基于 26.5\" QD-OLED Penta Tandem 面板，支持 UHD (3840×2160) 165Hz，标价 4,443 元。27M4N8800 获得 VESA DisplayHDR True Black 400 认证，HDR 峰值亮度 1000nit；表面为抗刮擦 ...",
-      "source": "IT之家",
-      "sourceKey": "ithome",
-      "region": "cn",
-      "pubDate": "2026-12-23 09:22:43",
       "category": "ai",
       "thumbnail": ""
     },
@@ -619,17 +894,6 @@
       "thumbnail": ""
     },
     {
-      "title": "Anthropic 内部任意时刻有 43000 个 agent 在运行",
-      "link": "https://www.oschina.net/news/504484/scaling-agents-at-anthropic",
-      "summary": "43,000 和 5,300。前者是 2026 年 10 月 Anthropic 最常用的内部 agent 平台上同时运行的 agent 数量，后者是同期员工人数。agent 已经是员工的八倍。 12 月 15 日，Anthropic Institute 发布了一份叫《Evidence from scaling agents at Anthropic》的报告，用自家公司八个月的数据回答一个问题：当...",
-      "source": "开源中国",
-      "sourceKey": "oschina",
-      "region": "cn",
-      "pubDate": "2026-12-23 03:58:10",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
       "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
       "link": "https://www.qbitai.com/2026/12/518900.html",
       "summary": "“已经一年没手写代码了”...",
@@ -652,39 +916,6 @@
       "thumbnail": ""
     },
     {
-      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-      "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-      "summary": "Historically, NASA has moved quickly to address issues with the cooling system....",
-      "source": "Ars Technica",
-      "sourceKey": "arstechnica",
-      "region": "us",
-      "pubDate": "2026-12-22 23:14:44",
-      "category": "space",
-      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-500x500.jpg"
-    },
-    {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts wi...",
-      "source": "The Verge",
-      "sourceKey": "theverge",
-      "region": "us",
-      "pubDate": "2026-12-22 22:54:35",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-      "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
-      "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black....",
-      "source": "Ars Technica",
-      "sourceKey": "arstechnica",
-      "region": "us",
-      "pubDate": "2026-12-22 22:30:19",
-      "category": "ai",
-      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311258450-500x500.jpg"
-    },
-    {
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
       "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model....",
@@ -694,17 +925,6 @@
       "pubDate": "2026-12-22 21:13:30",
       "category": "ai",
       "thumbnail": ""
-    },
-    {
-      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-      "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
-      "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?...",
-      "source": "Ars Technica",
-      "sourceKey": "arstechnica",
-      "region": "us",
-      "pubDate": "2026-12-22 20:54:28",
-      "category": "ai",
-      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-500x500.jpg"
     },
     {
       "title": "AI agents are asking questions about their consciousness",
@@ -718,17 +938,6 @@
       "thumbnail": ""
     },
     {
-      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
-      "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-      "summary": "The privilege escalation flaw dates back to December 2018....",
-      "source": "Ars Technica",
-      "sourceKey": "arstechnica",
-      "region": "us",
-      "pubDate": "2026-12-22 20:30:45",
-      "category": "other",
-      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-500x500.jpg"
-    },
-    {
       "title": "SpaceX recovered Starship and its booster together for the first time",
       "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
       "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time....",
@@ -737,61 +946,6 @@
       "region": "us",
       "pubDate": "2026-12-22 20:30:12",
       "category": "space",
-      "thumbnail": ""
-    },
-    {
-      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
-      "link": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
-      "summary": "Accused ShinyHunters hackers face decades in prison if convicted....",
-      "source": "Ars Technica",
-      "sourceKey": "arstechnica",
-      "region": "us",
-      "pubDate": "2026-12-22 19:55:05",
-      "category": "other",
-      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-500x500.jpg"
-    },
-    {
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any s...",
-      "source": "The Verge",
-      "sourceKey": "theverge",
-      "region": "us",
-      "pubDate": "2026-12-22 19:43:10",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "Xbox service is ‘back to normal’ after this morning’s outage",
-      "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-      "summary": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with re...",
-      "source": "The Verge",
-      "sourceKey": "theverge",
-      "region": "us",
-      "pubDate": "2026-12-22 19:33:44",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "Live-action Legend of Zelda gets first trailer",
-      "link": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-      "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"...",
-      "source": "Ars Technica",
-      "sourceKey": "arstechnica",
-      "region": "us",
-      "pubDate": "2026-12-22 19:30:18",
-      "category": "ai",
-      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/zeldaTOP-500x500-1797955680.jpg"
-    },
-    {
-      "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
-      "link": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
-      "summary": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a ...",
-      "source": "The Verge",
-      "sourceKey": "theverge",
-      "region": "us",
-      "pubDate": "2026-12-22 17:49:44",
-      "category": "other",
       "thumbnail": ""
     },
     {
@@ -806,17 +960,6 @@
       "thumbnail": ""
     },
     {
-      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"...",
-      "source": "Ars Technica",
-      "sourceKey": "arstechnica",
-      "region": "us",
-      "pubDate": "2026-12-22 17:20:26",
-      "category": "other",
-      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-500x500.jpg"
-    },
-    {
       "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
       "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
       "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers....",
@@ -824,61 +967,6 @@
       "sourceKey": "techcrunch",
       "region": "us",
       "pubDate": "2026-12-22 16:41:50",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-      "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-      "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators....",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "region": "us",
-      "pubDate": "2026-12-22 16:36:21",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family....",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "region": "us",
-      "pubDate": "2026-12-22 15:45:15",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
-      "link": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
-      "summary": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me....",
-      "source": "Ars Technica",
-      "sourceKey": "arstechnica",
-      "region": "us",
-      "pubDate": "2026-12-22 15:22:25",
-      "category": "other",
-      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink-500x500.jpg"
-    },
-    {
-      "title": "Are we in the middle of the next crypto war?",
-      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryp...",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "region": "us",
-      "pubDate": "2026-12-22 15:00:00",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
-      "link": "https://www.qbitai.com/2026/12/518871.html",
-      "summary": "允悲！...",
-      "source": "量子位",
-      "sourceKey": "qbitai",
-      "region": "cn",
-      "pubDate": "2026-12-22 14:06:26",
       "category": "ai",
       "thumbnail": ""
     },
@@ -894,17 +982,6 @@
       "thumbnail": ""
     },
     {
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut....",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "region": "us",
-      "pubDate": "2026-12-22 13:33:18",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
       "title": "The Download: The year’s worst tech and biology’s AI reckoning",
       "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
       "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technolog...",
@@ -913,17 +990,6 @@
       "region": "us",
       "pubDate": "2026-12-22 13:10:00",
       "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
-      "link": "https://www.qbitai.com/2026/12/518852.html",
-      "summary": "",
-      "source": "量子位",
-      "sourceKey": "qbitai",
-      "region": "cn",
-      "pubDate": "2026-12-22 12:54:47",
-      "category": "robot",
       "thumbnail": ""
     },
     {
@@ -1059,17 +1125,6 @@
       "thumbnail": ""
     },
     {
-      "title": "The six worst technologies of 2026",
-      "link": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
-      "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is to entertain, to inform, and, of course, t...",
-      "source": "MIT Tech Review",
-      "sourceKey": "mit-tech",
-      "region": "us",
-      "pubDate": "2026-12-21 10:00:00",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
       "title": "How to cut AI agent costs without switching models or renegotiating contracts",
       "link": "https://venturebeat.com/orchestration/how-to-cut-ai-agent-costs-without-switching-models-or-renegotiating-contracts",
       "summary": "The first AI agent budget most companies approve is a guess. Not because finance is careless, but because the bill no longer depends on how many people use the software. It depends on how many things ...",
@@ -1114,17 +1169,6 @@
       "thumbnail": ""
     },
     {
-      "title": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
-      "link": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
-      "summary": "Five weeks isn't a long time span for most human endeavors — but in the AI industry, it's long enough to trade up for a newer, faster, more capable model.Read more...",
-      "source": "VentureBeat",
-      "sourceKey": "venturebeat",
-      "region": "us",
-      "pubDate": "2026-12-18 19:19:44",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
       "title": "Powering Progress With Renewable Energy",
       "link": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
       "summary": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now.That...",
@@ -1147,28 +1191,6 @@
       "thumbnail": ""
     },
     {
-      "title": "The Download: Changing Hollywood’s longevity narrative",
-      "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants t...",
-      "source": "MIT Tech Review",
-      "sourceKey": "mit-tech",
-      "region": "us",
-      "pubDate": "2026-12-18 13:10:00",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "Why people aren’t always on board with longevity research",
-      "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
-      "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physi...",
-      "source": "MIT Tech Review",
-      "sourceKey": "mit-tech",
-      "region": "us",
-      "pubDate": "2026-12-18 10:00:00",
-      "category": "other",
-      "thumbnail": ""
-    },
-    {
       "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
       "link": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
       "summary": "What’s an engaging way to motivate IEEE’s global community to develop innovative educational programs for youngsters, sparking their interest in engineering and inspiring them to solve real-world prob...",
@@ -1176,28 +1198,6 @@
       "sourceKey": "ieee",
       "region": "us",
       "pubDate": "2026-12-16 19:00:01",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
-      "link": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
-      "summary": "This article is brought to you by TARSBOT.For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands man...",
-      "source": "IEEE Spectrum",
-      "sourceKey": "ieee",
-      "region": "us",
-      "pubDate": "2026-12-15 09:00:02",
-      "category": "ai",
-      "thumbnail": ""
-    },
-    {
-      "title": "IEEE TryEngineering At 20 Continues to Inspire Future Engineers",
-      "link": "https://spectrum.ieee.org/tryengineering-at-20",
-      "summary": "IEEE launched TryEngineering in 2006, administered by IEEE Educational Activities, with a simple but ambitious goal: make engineering more accessible, understandable, and engaging for preuniversity st...",
-      "source": "IEEE Spectrum",
-      "sourceKey": "ieee",
-      "region": "us",
-      "pubDate": "2026-12-14 19:00:01",
       "category": "ai",
       "thumbnail": ""
     },
